@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# Accidental scrapes / local junk
+assets/html/
+
+# OS / editor
+.idea/
+.vscode/
+*.swp
+*~
