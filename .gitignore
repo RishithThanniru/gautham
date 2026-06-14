@@ -13,3 +13,9 @@ assets/images/gm-placeholders/
 .vscode/
 *.swp
 *~
+
+# Local FFmpeg binary
+scripts/ffmpeg/
+
+assets/videos/originals/
+
