@@ -105,6 +105,7 @@ assets/videos/
   polycab-wires-hero.mp4
   luker-lighting-hero.mp4
   honeywell-switches-hero-v6.mp4
+  honeywell-cable-management-hero.mp4
   showcase.mp4
 ```
 

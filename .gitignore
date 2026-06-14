@@ -6,6 +6,7 @@ Thumbs.db
 
 # Accidental scrapes / local junk
 assets/html/
+assets/images/gm-placeholders/
 
 # OS / editor
 .idea/
