@@ -56,7 +56,7 @@ $brand_links = array(
 
       <a href="mailto:<?php echo esc_attr(ge_get_email()); ?>" class="ge-footer__btn ge-footer__btn--outline"><?php echo ge_lucide_icon('mail'); ?> Email Us</a>
 
-      <a href="#contact" class="ge-footer__btn ge-footer__btn--white">Get a Quote <?php echo ge_lucide_icon('arrow-up-right'); ?></a>
+      <a href="/contact" class="ge-footer__btn ge-footer__btn--white">Get a Quote <?php echo ge_lucide_icon('arrow-up-right'); ?></a>
 
     </div>
 
@@ -158,11 +158,11 @@ $brand_links = array(
 
       <span class="ge-footer__bar-links">
 
-        <a href="#">Privacy</a>
+        <a href="<?php echo esc_url(home_url('/privacy-policy')); ?>">Privacy</a>
 
-        <a href="#">Terms</a>
+        <a href="<?php echo esc_url(home_url('/terms')); ?>">Terms</a>
 
-        <a href="#">Warranty</a>
+        <a href="<?php echo esc_url(home_url('/warranty')); ?>">Warranty</a>
 
       </span>
 

@@ -34,7 +34,7 @@ $home = esc_url(home_url('/'));
 
         <p class="ge-ap-who__lead">
 
-          Founded in 2021 by Siddu — with strategic guidance from Ramesh and Kidambi —
+          Founded in 2021 by Siddhartha Gandavarapu — with strategic guidance from Ramesh Kidambi —
 
           Gautham Enterprises began as a focused counter for honest, branded
 
@@ -132,9 +132,9 @@ $home = esc_url(home_url('/'));
 
         </p>
 
-        <a href="<?php echo $home; ?>#contact" class="ge-ap-btn ge-ap-btn--ink">
+        <a href="<?php echo esc_url(home_url('/contact')); ?>" class="ge-ap-btn ge-ap-btn--ink">
 
-          More About Us
+          Get in Touch
 
           <span class="ge-ap-btn__icon"><?php echo ge_lucide_icon('arrow-up-right'); ?></span>
 

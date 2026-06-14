@@ -32,9 +32,9 @@ $home = esc_url(home_url('/'));
 
 
 
-    <a href="<?php echo $home; ?>#contact" class="ge-btn-brand ge-nav__cta">
+    <a href="<?php echo esc_url(home_url('/contact')); ?>" class="ge-btn-brand ge-nav__cta">
 
-      Get Started
+      Get Quote
 
       <span class="ge-btn-brand__icon"><?php echo ge_lucide_icon('arrow-up-right'); ?></span>
 

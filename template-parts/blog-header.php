@@ -1,4 +1,27 @@
 <?php
+if (!function_exists('get_template_part')) {
+  function get_template_part($slug, $name = null, $args = array()) {
+    $templates = array();
+    if ($name) {
+      $templates[] = $slug . '-' . $name . '.php';
+    }
+    $templates[] = $slug . '.php';
+    $located = '';
+    foreach ($templates as $template) {
+      if (file_exists(dirname(__FILE__) . '/' . $template)) {
+        $located = dirname(__FILE__) . '/' . $template;
+        break;
+      }
+    }
+    if ($located) {
+      include $located;
+    }
+  }
+}
+if (!function_exists('esc_html')) {
+  function esc_html($text) { return $text; }
+}
+
 /**
  * Compact blog header — solid nav + title band (not full-page hero).
  */

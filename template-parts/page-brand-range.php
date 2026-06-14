@@ -42,7 +42,7 @@ $home = esc_url(home_url('/'));
             </div>
             <p class="ge-bp-card__desc"><?php echo esc_html($cat['desc']); ?></p>
             <div class="ge-bp-card__actions">
-              <a href="<?php echo $home; ?>#contact" class="ge-bp-card__btn ge-bp-card__btn--ink">Get Quote</a>
+              <a href="#contact" class="ge-bp-card__btn ge-bp-card__btn--ink">Get Quote</a>
               <a href="#<?php echo esc_attr($cat['id']); ?>" class="ge-bp-card__btn ge-bp-card__btn--outline">
                 View Range
                 <?php echo ge_lucide_icon('arrow-up-right'); ?>

@@ -51,7 +51,7 @@ $slides = ge_get_hero_slides();
         </div>
 
         <div class="ge-hero-actions">
-          <a href="#contact" class="ge-btn-brand">
+          <a href="#brands" class="ge-btn-brand">
             View Services
             <span class="ge-btn-brand__icon"><?php echo ge_icon('arrow-up-right'); ?></span>
           </a>

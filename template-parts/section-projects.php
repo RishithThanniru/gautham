@@ -34,9 +34,9 @@
               <h3><?php echo esc_html($project['title']); ?></h3>
               <p class="ge-projects__loc"><?php echo ge_icon('map-pin'); ?> <?php echo esc_html($project['location']); ?></p>
             </div>
-            <a href="#contact" class="ge-projects__card-link" aria-label="<?php echo esc_attr('View ' . $project['title']); ?>">
+            <span class="ge-projects__card-link" aria-hidden="true">
               <?php echo ge_icon('arrow-up-right'); ?>
-            </a>
+            </span>
           </div>
           <div class="ge-projects__card-img">
             <?php ge_image($project['image'], $project['title'], array('loading' => 'lazy')); ?>

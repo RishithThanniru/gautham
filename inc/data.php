@@ -73,7 +73,12 @@ function ge_get_nav_brands()
       'name' => 'Luker',
       'category' => 'Premium Lighting',
       'logo' => 'assets/images/logo-luker.svg',
-      'sub' => array('LED Bulbs & Tubes', 'Outdoor Lights', 'Industrial Lights', 'Solar & Track'),
+      'sub' => array(
+        array('label' => 'LED Bulbs & Tubes', 'url' => home_url('/brands/luker#bulbs')),
+        array('label' => 'Outdoor Lights', 'url' => home_url('/brands/luker#outdoor')),
+        array('label' => 'Industrial Lights', 'url' => home_url('/brands/luker#industrial')),
+        array('label' => 'Solar & Track', 'url' => home_url('/brands/luker#solar')),
+      ),
     ),
     array(
       'slug' => 'honeywell',
@@ -81,9 +86,9 @@ function ge_get_nav_brands()
       'category' => 'Smart Switches',
       'logo' => 'assets/images/logo-honeywell.png',
       'sub' => array(
-        'Blenze Pro',
-        'Honeywell EVO',
-        'BMS Standalone Sensors',
+        array('label' => 'Blenze Pro', 'url' => home_url('/brands/honeywell#blenze')),
+        array('label' => 'Honeywell EVO', 'url' => home_url('/brands/honeywell#evo')),
+        array('label' => 'BMS Standalone Sensors', 'url' => home_url('/brands/honeywell#bms-sensors')),
         array(
           'label' => 'Cable Management',
           'url' => home_url('/brands/honeywell/cable-management'),
@@ -95,14 +100,22 @@ function ge_get_nav_brands()
       'name' => 'Atomberg',
       'category' => 'BLDC Fans',
       'logo' => 'assets/images/logo-atomberg.svg',
-      'sub' => array('Ceiling Fans', 'Exhaust Fans', 'Pedestal Fans', 'Table Fans'),
+      'sub' => array(
+        array('label' => 'Ceiling Fans', 'url' => home_url('/brands/atomberg#ceiling')),
+        array('label' => 'Exhaust Fans', 'url' => home_url('/brands/atomberg#exhaust')),
+        array('label' => 'Pedestal Fans', 'url' => home_url('/brands/atomberg#pedestal')),
+        array('label' => 'Table Fans', 'url' => home_url('/brands/atomberg#table')),
+      ),
     ),
     array(
       'slug' => 'polycab',
       'name' => 'Polycab',
       'category' => 'Wires & Cables',
       'logo' => 'assets/images/logo-polycab.png',
-      'sub' => array('Polycab LF FR 180M', 'Polycab Wire 2.5 Sqmm FRLSh 300 mtrs'),
+      'sub' => array(
+        array('label' => 'Polycab LF FR 180M', 'url' => home_url('/brands/polycab#lffr-180m')),
+        array('label' => 'Polycab Wire 2.5 Sqmm FRLSh 300 mtrs', 'url' => home_url('/brands/polycab#frlsh-2-5-300')),
+      ),
     ),
   );
 }
@@ -110,10 +123,10 @@ function ge_get_nav_brands()
 function ge_get_brands_grid()
 {
   return array(
-    array('name' => 'Luker', 'tagline' => 'Architectural & ambient lighting', 'logo' => 'assets/images/logo-luker.svg'),
-    array('name' => 'Honeywell', 'tagline' => 'Smart switches & home automation', 'logo' => 'assets/images/logo-honeywell.png'),
-    array('name' => 'Atomberg', 'tagline' => 'Energy-efficient BLDC fans', 'logo' => 'assets/images/logo-atomberg.svg'),
-    array('name' => 'Polycab', 'tagline' => 'Zero-failure wires & cables', 'logo' => 'assets/images/logo-polycab.png'),
+    array('name' => 'Luker', 'slug' => 'luker', 'tagline' => 'Architectural & ambient lighting', 'logo' => 'assets/images/logo-luker.svg'),
+    array('name' => 'Honeywell', 'slug' => 'honeywell', 'tagline' => 'Smart switches & home automation', 'logo' => 'assets/images/logo-honeywell.png'),
+    array('name' => 'Atomberg', 'slug' => 'atomberg', 'tagline' => 'Energy-efficient BLDC fans', 'logo' => 'assets/images/logo-atomberg.svg'),
+    array('name' => 'Polycab', 'slug' => 'polycab', 'tagline' => 'Zero-failure wires & cables', 'logo' => 'assets/images/logo-polycab.png'),
   );
 }
 
@@ -169,12 +182,12 @@ function ge_get_client_marquee_items()
 function ge_get_projects()
 {
   return array(
-    array('title' => 'Skyline Residences', 'location' => 'Banjara Hills, Hyderabad', 'scope' => '120-unit smart switch & lighting fit-out', 'tag' => 'Residential Tower', 'image' => 'assets/images/project-aarti-residential.jpg'),
-    array('title' => 'Lumen Boutique Hotel', 'location' => 'MG Road, Bengaluru', 'scope' => 'BLDC fans + ambient lighting across 48 rooms', 'tag' => 'Hospitality', 'image' => 'assets/images/slide-fans.jpg'),
+    array('title' => 'Skyline Residences', 'location' => 'Banjara Hills, Hyderabad', 'scope' => '120-unit smart switch & lighting fit-out', 'tag' => 'Residential Tower', 'image' => 'assets/images/project001.jpg'),
+    array('title' => 'Lumen Boutique Hotel', 'location' => 'MG Road, Bengaluru', 'scope' => 'BLDC fans + ambient lighting across 48 rooms', 'tag' => 'Hospitality', 'image' => 'assets/images/lumen-boutique-hotel.jpg'),
     array('title' => 'Hillview Villa', 'location' => 'Whitefield, Bengaluru', 'scope' => 'Full-home wiring & home-automation rollout', 'tag' => 'Luxury Villa', 'image' => 'assets/images/project-aarti-villa.jpg'),
-    array('title' => 'Astra Tech Park', 'location' => 'HITEC City, Hyderabad', 'scope' => 'Office wiring, panels & emergency lighting', 'tag' => 'Commercial', 'image' => 'assets/images/about-shop.jpg'),
-    array('title' => 'Coastal Greens Apartments', 'location' => 'Visakhapatnam', 'scope' => 'Modular switches & Polycab cabling, 86 flats', 'tag' => 'Apartments', 'image' => 'assets/images/project-aarti-switches.jpg'),
-    array('title' => 'Meridian Factory Block', 'location' => 'Sricity SEZ', 'scope' => 'Heavy-duty industrial wiring & distribution', 'tag' => 'Industrial', 'image' => 'assets/images/slide-wires.jpg'),
+    array('title' => 'Astra Tech Park', 'location' => 'HITEC City, Hyderabad', 'scope' => 'Office wiring, panels & emergency lighting', 'tag' => 'Commercial', 'image' => 'assets/images/project002.jpg'),
+    array('title' => 'Coastal Greens Apartments', 'location' => 'Visakhapatnam', 'scope' => 'Modular switches & Polycab cabling, 86 flats', 'tag' => 'Apartments', 'image' => 'assets/images/project003.jpg'),
+    array('title' => 'Meridian Factory Block', 'location' => 'Sricity SEZ', 'scope' => 'Heavy-duty industrial wiring & distribution', 'tag' => 'Industrial', 'image' => 'assets/images/project004.jpg'),
   );
 }
 
@@ -220,16 +233,19 @@ function ge_get_contact_info_cards()
     array(
       'icon' => 'mail',
       'title' => 'Email',
+      'type' => 'email',
       'lines' => array(ge_get_email()),
     ),
     array(
       'icon' => 'phone',
       'title' => 'Phone',
+      'type' => 'phone',
       'lines' => array(ge_get_phone()),
     ),
     array(
       'icon' => 'map-pin',
       'title' => 'Location',
+      'type' => 'text',
       'lines' => $location_lines,
     ),
   );

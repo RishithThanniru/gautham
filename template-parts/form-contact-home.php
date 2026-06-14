@@ -25,7 +25,7 @@
     </div>
     <button type="submit" class="ge-contact__submit">
       <span data-submit-label>Get a Quote</span>
-      <?php echo ge_lucide_icon('search'); ?>
+      <?php echo ge_lucide_icon('arrow-up-right'); ?>
     </button>
   </div>
   <div class="ge-contact__success" data-contact-success hidden>

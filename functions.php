@@ -3,6 +3,106 @@
  * Gautam Enterprises theme functions.
  */
 
+if (!function_exists('esc_html')) {
+  function esc_html($text) { return $text; }
+}
+if (!function_exists('esc_attr')) {
+  function esc_attr($text) { return $text; }
+}
+if (!function_exists('esc_url')) {
+  function esc_url($url) { return $url; }
+}
+if (!function_exists('esc_html_e')) {
+  function esc_html_e($text, $domain = 'default') { echo esc_html($text); }
+}
+if (!function_exists('esc_attr_e')) {
+  function esc_attr_e($text, $domain = 'default') { echo esc_attr($text); }
+}
+if (!function_exists('wp_enqueue_style')) {
+  function wp_enqueue_style() { return true; }
+}
+if (!function_exists('wp_enqueue_script')) {
+  function wp_enqueue_script() { return true; }
+}
+if (!function_exists('get_template_directory_uri')) {
+  function get_template_directory_uri() { return ''; }
+}
+if (!function_exists('get_stylesheet_uri')) {
+  function get_stylesheet_uri() { return ''; }
+}
+if (!function_exists('add_theme_support')) {
+  function add_theme_support() { return true; }
+}
+if (!function_exists('register_nav_menus')) {
+  function register_nav_menus() { return true; }
+}
+if (!function_exists('__')) {
+  function __($text, $domain = 'default') { return $text; }
+}
+if (!function_exists('wp_json_encode')) {
+  function wp_json_encode($data, $options = 0, $depth = 512) { return json_encode($data, $options, $depth); }
+}
+if (!function_exists('sanitize_html_class')) {
+  function sanitize_html_class($class) { return preg_replace('/[^A-Za-z0-9_-]+/', '-', strtolower(trim((string) $class))); }
+}
+if (!function_exists('register_setting')) {
+  function register_setting($option_group, $option_name, $args = array()) { return true; }
+}
+if (!function_exists('absint')) {
+  function absint($value) { return (int) $value; }
+}
+if (!function_exists('sanitize_textarea_field')) {
+  function sanitize_textarea_field($value) { return trim((string) $value); }
+}
+if (!function_exists('sanitize_email')) {
+  function sanitize_email($email) { return trim((string) $email); }
+}
+if (!function_exists('sanitize_text_field')) {
+  function sanitize_text_field($value) { return trim((string) $value); }
+}
+if (!function_exists('current_user_can')) {
+  function current_user_can($capability) { return true; }
+}
+if (!function_exists('esc_textarea')) {
+  function esc_textarea($text) { return $text; }
+}
+if (!function_exists('selected')) {
+  function selected($selected, $current = true, $echo = true) { if ($echo) { echo $selected == $current ? ' selected="selected"' : ''; } return $selected == $current ? ' selected="selected"' : ''; }
+}
+if (!function_exists('admin_url')) {
+  function admin_url($path = '') { return $path; }
+}
+if (!function_exists('esc_html__')) {
+  function esc_html__($text, $domain = 'default') { return esc_html($text); }
+}
+if (!function_exists('get_template_part')) {
+  function get_template_part($slug, $name = null, $args = array()) {
+    $templates = array();
+    if ($name) {
+      $templates[] = $slug . '-' . $name . '.php';
+    }
+    $templates[] = $slug . '.php';
+    $located = '';
+    foreach ($templates as $template) {
+      if (file_exists(get_template_directory() . '/' . $template)) {
+        $located = get_template_directory() . '/' . $template;
+        break;
+      }
+    }
+    if ($located) {
+      load_template($located, false);
+    }
+  }
+}
+if (!function_exists('load_template')) {
+  function load_template($template, $load = true) {
+    if ($load && file_exists($template)) {
+      include $template;
+    }
+    return $template;
+  }
+}
+
 require_once get_template_directory() . '/inc/helpers.php';
 require_once get_template_directory() . '/inc/cms.php';
 require_once get_template_directory() . '/inc/forms.php';
@@ -16,6 +116,8 @@ require_once get_template_directory() . '/inc/admin-settings.php';
 require_once get_template_directory() . '/inc/acf-fields.php';
 
 define('GE_THEME_VERSION', '2.9.6');
+
+add_action('init', 'ge_create_policy_pages', 20);
 
 function ge_enqueue_assets()
 {

@@ -17,7 +17,7 @@ $badge = !empty($brand['dealer_badge']) ? $brand['dealer_badge'] : 'Dealer';
       </span>
       <h2 class="ge-bp-cta__title"><?php echo esc_html($brand['cta_title']); ?></h2>
     </div>
-    <a href="<?php echo $home; ?>#contact" class="ge-ap-btn ge-ap-btn--brand ge-ap-btn--lg">
+    <a href="#contact" class="ge-ap-btn ge-ap-btn--brand ge-ap-btn--lg">
       Request a Quote
       <span class="ge-ap-btn__icon ge-ap-btn__icon--ink"><?php echo ge_lucide_icon('arrow-up-right'); ?></span>
     </a>

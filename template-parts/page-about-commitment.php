@@ -17,12 +17,6 @@ $last = count($commitments) - 1;
       <div class="ge-ap-section-head__title">
         <h2>We don't just sell electrical — we stand behind every switch, fan and metre of wire.</h2>
       </div>
-      <div class="ge-ap-section-head__action">
-        <a href="<?php echo $home; ?>#contact" class="ge-ap-btn ge-ap-btn--brand ge-ap-btn--sm">
-          Know More
-          <span class="ge-ap-btn__icon ge-ap-btn__icon--ink"><?php echo ge_lucide_icon('arrow-up-right'); ?></span>
-        </a>
-      </div>
     </div>
 
     <div class="ge-ap-commitment__grid">

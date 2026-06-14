@@ -35,7 +35,7 @@
       </ul>
       <div class="ge-about__divider"></div>
       <div class="ge-about__cta-row">
-        <a href="#contact" class="ge-btn-brand ge-btn-brand--about">
+        <a href="/about" class="ge-btn-brand ge-btn-brand--about">
           More About Us
           <span class="ge-btn-brand__icon"><?php echo ge_lucide_icon('arrow-up-right'); ?></span>
         </a>

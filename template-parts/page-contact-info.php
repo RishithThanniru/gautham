@@ -36,7 +36,13 @@ $cards = ge_get_contact_info_cards();
               <h3 class="ge-cp-info__card-title"><?php echo esc_html($card['title']); ?></h3>
               <div class="ge-cp-info__card-lines">
                 <?php foreach ($card['lines'] as $line) : ?>
-                  <p><?php echo esc_html($line); ?></p>
+                  <?php if (($card['type'] ?? 'text') === 'email') : ?>
+                    <p><a href="mailto:<?php echo esc_attr($line); ?>"><?php echo esc_html($line); ?></a></p>
+                  <?php elseif (($card['type'] ?? 'text') === 'phone') : ?>
+                    <p><a href="tel:<?php echo esc_attr(preg_replace('/\s+/', '', $line)); ?>"><?php echo esc_html($line); ?></a></p>
+                  <?php else : ?>
+                    <p><?php echo esc_html($line); ?></p>
+                  <?php endif; ?>
                 <?php endforeach; ?>
               </div>
             </div>

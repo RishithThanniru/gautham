@@ -271,10 +271,6 @@ function ge_enqueue_forms_bridge()
     return;
   }
 
-  if (!is_front_page() && !is_page('contact')) {
-    return;
-  }
-
   $form_id = ge_get_fluent_form_id();
 
   wp_enqueue_script(

@@ -196,3 +196,104 @@ function ge_get_brand_template_data()
 
   return null;
 }
+
+function ge_create_policy_pages()
+{
+  $pages = array(
+    array(
+      'post_name'  => 'privacy-policy',
+      'post_title' => 'Privacy Policy',
+      'post_content' => '<p><em>Last Updated: June 2026</em></p>
+<p>Gautham Enterprises ("we", "our", "us") respects your privacy and is committed to protecting any personal information you share with us through this website.</p>
+<h2>Information We Collect</h2>
+<p>When you submit an enquiry, request a quotation, or contact us through our website, we may collect:</p>
+<ul><li>Name</li><li>Phone number</li><li>Email address</li><li>Company name (if provided)</li><li>Project details or enquiry information</li></ul>
+<p>We may also collect basic website analytics information such as browser type, device information, and pages visited.</p>
+<h2>How We Use Your Information</h2>
+<p>We use the information you provide to:</p>
+<ul><li>Respond to enquiries and quotation requests</li><li>Provide product information and support</li><li>Improve our website and customer experience</li><li>Communicate regarding orders, deliveries, warranties, and services</li></ul>
+<h2>Information Sharing</h2>
+<p>We do not sell, rent, or trade your personal information to third parties.</p>
+<p>Your information may be shared only when necessary with:</p>
+<ul><li>Brand partners or suppliers involved in fulfilling your request</li><li>Service providers supporting website operations</li><li>Government authorities where required by law</li></ul>
+<h2>Data Security</h2>
+<p>We take reasonable measures to protect your information against unauthorized access, misuse, or disclosure.</p>
+<h2>Third-Party Links</h2>
+<p>Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of those websites.</p>
+<h2>Your Rights</h2>
+<p>You may contact us at any time to:</p>
+<ul><li>Request access to your information</li><li>Correct inaccurate information</li><li>Request deletion of your information where applicable</li></ul>
+<h2>Contact Us</h2>
+<p>Gautham Enterprises<br>Shop No-141/13, Durga Bhavan, Near Bible House, RP Road, Rashtrapati Road, Secunderabad-500003, Telangana<br>Phone: +91 9493216954<br>Email: gautamentp55@gmail.com</p>
+<p>By using this website, you agree to this Privacy Policy.</p>',
+    ),
+    array(
+      'post_name'  => 'terms',
+      'post_title' => 'Terms &amp; Conditions',
+      'post_content' => '<p><em>Last Updated: June 2026</em></p>
+<p>Welcome to Gautham Enterprises. By accessing and using this website, you agree to the following terms and conditions.</p>
+<h2>Website Usage</h2>
+<p>The content on this website is provided for general information purposes only. We reserve the right to modify, update, or remove content without prior notice.</p>
+<h2>Product Information</h2>
+<p>We strive to keep all product descriptions, specifications, images, and pricing accurate. However:</p>
+<ul><li>Product availability may change without notice.</li><li>Images may be for illustrative purposes only.</li><li>Specifications may vary based on manufacturer updates.</li><li>Pricing is subject to change without prior notice.</li></ul>
+<h2>Quotations</h2>
+<p>Any quotation provided through the website, email, WhatsApp, or phone is subject to product availability and final confirmation.</p>
+<h2>Intellectual Property</h2>
+<p>All website content including text, graphics, logos, images, and design elements are the property of Gautham Enterprises or their respective owners and may not be copied or reproduced without permission.</p>
+<h2>Third-Party Brands</h2>
+<p>All trademarks, logos, and product names including Honeywell, Luker, Atomberg, and Polycab belong to their respective owners. Their appearance on this website does not imply ownership by Gautham Enterprises.</p>
+<h2>Limitation of Liability</h2>
+<p>Gautham Enterprises shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use of this website or reliance on its content.</p>
+<h2>Governing Law</h2>
+<p>These terms shall be governed by and interpreted in accordance with the laws of India.</p>
+<h2>Contact Information</h2>
+<p>Gautham Enterprises<br>Phone: +91 9493216954<br>Email: gautamentp55@gmail.com</p>',
+    ),
+    array(
+      'post_name'  => 'warranty',
+      'post_title' => 'Warranty Policy',
+      'post_content' => '<p><em>Last Updated: June 2026</em></p>
+<p>At Gautham Enterprises, we supply genuine products sourced directly from brands and authorised distributors.</p>
+<h2>Manufacturer Warranty</h2>
+<p>All products sold by Gautham Enterprises are covered by the warranty terms provided by their respective manufacturers.</p>
+<p>Warranty periods, coverage, and conditions vary by brand and product category.</p>
+<h2>Warranty Support</h2>
+<p>Our team will assist customers with:</p>
+<ul><li>Warranty claim guidance</li><li>Product verification</li><li>Replacement coordination (subject to manufacturer approval)</li><li>Service center information</li></ul>
+<h2>Warranty Exclusions</h2>
+<p>Warranty may not apply in cases involving:</p>
+<ul><li>Physical damage</li><li>Improper installation</li><li>Misuse or negligence</li><li>Unauthorized repairs or modifications</li><li>Damage caused by electrical faults, water ingress, fire, or natural disasters</li></ul>
+<h2>Damaged or Incorrect Products</h2>
+<p>If you receive a damaged, defective, or incorrect product, please contact us within 48 hours of delivery with supporting photographs and purchase details.</p>
+<h2>Claim Process</h2>
+<p>To initiate a warranty claim:</p>
+<ol><li>Contact our support team.</li><li>Provide invoice or proof of purchase.</li><li>Share product details and issue description.</li><li>Follow the instructions provided by our team or the manufacturer.</li></ol>
+<h2>Support Contact</h2>
+<p>Gautham Enterprises<br>Phone: +91 9493216954<br>Email: gautamentp55@gmail.com</p>
+<p>We are committed to helping customers obtain prompt support under applicable manufacturer warranty programs.</p>',
+    ),
+  );
+
+  foreach ($pages as $page) {
+    $existing = get_page_by_path($page['post_name']);
+    if ($existing) {
+      wp_update_post(array(
+        'ID'           => $existing->ID,
+        'post_content' => $page['post_content'],
+        'post_title'   => $page['post_title'],
+      ));
+      continue;
+    }
+
+    wp_insert_post(array(
+      'post_title'     => $page['post_title'],
+      'post_name'      => $page['post_name'],
+      'post_content'   => $page['post_content'],
+      'post_status'    => 'publish',
+      'post_type'      => 'page',
+      'comment_status' => 'closed',
+      'ping_status'    => 'closed',
+    ));
+  }
+}

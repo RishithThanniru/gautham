@@ -14,7 +14,7 @@
     </div>
     <div class="ge-brands__grid">
       <?php foreach ($brands as $brand) : ?>
-        <article class="ge-brands__card ge-reveal">
+        <a href="<?php echo esc_url(home_url('/brands/' . $brand['slug'])); ?>" class="ge-brands__card ge-reveal">
           <div class="ge-brands__card-img">
             <img src="<?php echo esc_url(ge_asset_uri($brand['logo'])); ?>" alt="<?php echo esc_attr($brand['name']); ?> logo" loading="lazy">
           </div>
@@ -22,7 +22,7 @@
             <h3><?php echo esc_html($brand['name']); ?></h3>
             <p><?php echo esc_html($brand['tagline']); ?></p>
           </div>
-        </article>
+        </a>
       <?php endforeach; ?>
     </div>
   </div>

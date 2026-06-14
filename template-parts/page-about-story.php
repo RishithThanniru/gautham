@@ -17,7 +17,7 @@ $map_url = ge_get_map_url();
         Secunderabad and beyond.
       </p>
       <p>
-        Founded by <strong>Siddu</strong>, with the guidance of <strong>Ramesh</strong> and <strong>Kidambi</strong>,
+        Founded by <strong>Siddhartha Gandavarapu</strong>, with the guidance of <strong>Ramesh Kidambi</strong>,
         Gautham Enterprises works hand in hand with <strong>Aarti Switchgear</strong>,
         bringing eight years of wholesale market experience to every counter conversation
         and site delivery. Together we supply electrical departments across residential,
@@ -31,7 +31,7 @@ $map_url = ge_get_map_url();
     </div>
     <div class="ge-ap-story__location">
       <h3>Visit us</h3>
-      <p class="ge-ap-story__company">Aarti Switchgear Pvt Ltd</p>
+      <p class="ge-ap-story__company">Gautham Enterprise Pvt Ltd</p>
       <address>
         Shop No-141/13, Durga Bhavan, Near Bible House,<br>
         RP Road, Rashtrapati Road,<br>

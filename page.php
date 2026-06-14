@@ -7,7 +7,7 @@ get_header();
 
 <main id="primary" class="ge-page">
   <?php get_template_part('template-parts/navbar', null, array('transparent' => false)); ?>
-  <div class="ge-container" style="padding: 8rem 0 4rem;">
+  <div class="ge-container" style="padding-top: 8rem; padding-bottom: 4rem;">
     <?php
     while (have_posts()) :
       the_post();
