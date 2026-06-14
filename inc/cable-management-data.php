@@ -21,7 +21,7 @@ function ge_get_cable_management_page()
       'url' => home_url('/brands/honeywell'),
     ),
     'hero_tagline' => 'Dealer — Honeywell MK Cable Management System',
-    'hero_video' => 'assets/videos/honeywell-switches-hero-v6.mp4',
+    'hero_video' => 'assets/videos/honeywell-cable-management-hero.mp4',
     'intro' => array(
       'kicker' => 'Honeywell MK',
       'title' => 'Pioneering cable management for modern buildings.',

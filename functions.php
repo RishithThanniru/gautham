@@ -15,7 +15,7 @@ require_once get_template_directory() . '/inc/nav.php';
 require_once get_template_directory() . '/inc/admin-settings.php';
 require_once get_template_directory() . '/inc/acf-fields.php';
 
-define('GE_THEME_VERSION', '2.9.3');
+define('GE_THEME_VERSION', '2.9.4');
 
 function ge_enqueue_assets()
 {
