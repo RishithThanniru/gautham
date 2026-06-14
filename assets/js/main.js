@@ -4,18 +4,29 @@
   /* Mobile nav */
   const burger = document.querySelector(".ge-nav__burger");
   const mobileMenu = document.getElementById("ge-mobile-menu");
+
+  function setMobileNav(open) {
+    if (!burger || !mobileMenu) return;
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    mobileMenu.hidden = !open;
+    mobileMenu.classList.toggle("is-open", open);
+    document.body.classList.toggle("ge-nav-open", open);
+  }
+
   if (burger && mobileMenu) {
     burger.addEventListener("click", function () {
       const open = burger.getAttribute("aria-expanded") === "true";
-      burger.setAttribute("aria-expanded", String(!open));
-      mobileMenu.hidden = open;
-      mobileMenu.classList.toggle("is-open", !open);
+      setMobileNav(!open);
+    });
+    mobileMenu.querySelectorAll("[data-mobile-nav-close]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setMobileNav(false);
+      });
     });
     mobileMenu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
-        burger.setAttribute("aria-expanded", "false");
-        mobileMenu.hidden = true;
-        mobileMenu.classList.remove("is-open");
+        setMobileNav(false);
       });
     });
   }
@@ -61,115 +72,7 @@
     );
   }
 
-  /* Contact form (client-side validation mock submit) */
-  const form = document.querySelector("[data-contact-form]");
-  const success = document.querySelector("[data-contact-success]");
-  const resetBtn = document.querySelector("[data-contact-reset]");
-  if (form && success) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      const data = new FormData(form);
-      const values = {
-        name: String(data.get("name") || "").trim(),
-        email: String(data.get("email") || "").trim(),
-        phone: String(data.get("phone") || "").trim(),
-        message: String(data.get("message") || "").trim(),
-      };
-      const errors = {};
-      if (!values.name) errors.name = "Name is required";
-      if (!values.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) errors.email = "Invalid email";
-      if (!values.phone || values.phone.length < 7) errors.phone = "Invalid phone";
-      if (!values.message) errors.message = "Message is required";
-
-      form.querySelectorAll("[data-error]").forEach(function (el) {
-        const key = el.getAttribute("data-error");
-        if (errors[key]) {
-          el.textContent = errors[key];
-          el.hidden = false;
-        } else {
-          el.textContent = "";
-          el.hidden = true;
-        }
-      });
-
-      if (Object.keys(errors).length) return;
-
-      const label = form.querySelector("[data-submit-label]");
-      if (label) label.textContent = "Sending";
-      setTimeout(function () {
-        form.hidden = true;
-        success.hidden = false;
-        if (label) label.textContent = "Get a Quote";
-        form.reset();
-      }, 600);
-    });
-
-    if (resetBtn) {
-      resetBtn.addEventListener("click", function () {
-        success.hidden = true;
-        form.hidden = false;
-      });
-    }
-  }
-
-  /* Contact page form */
-  const cpForm = document.querySelector("[data-contact-page-form]");
-  const cpSuccess = document.querySelector("[data-contact-page-success]");
-  const cpReset = document.querySelector("[data-contact-page-reset]");
-  if (cpForm && cpSuccess) {
-    cpForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      const data = new FormData(cpForm);
-      const values = {
-        name: String(data.get("name") || "").trim(),
-        email: String(data.get("email") || "").trim(),
-        phone: String(data.get("phone") || "").trim(),
-        inquiry: String(data.get("inquiry") || "").trim(),
-        message: String(data.get("message") || "").trim(),
-      };
-      const errors = {};
-      if (!values.name) errors.name = "Name is required";
-      if (!values.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) errors.email = "Invalid email";
-      if (!values.phone || values.phone.length < 7) errors.phone = "Invalid phone";
-      if (!values.inquiry) errors.inquiry = "Please choose an option";
-      if (!values.message) errors.message = "Message is required";
-
-      cpForm.querySelectorAll("[data-cp-error]").forEach(function (el) {
-        const key = el.getAttribute("data-cp-error");
-        const field = el.closest(".ge-cp-form__field");
-        if (errors[key]) {
-          el.textContent = errors[key];
-          el.hidden = false;
-          if (field) field.classList.add("is-error");
-        } else {
-          el.textContent = "";
-          el.hidden = true;
-          if (field) field.classList.remove("is-error");
-        }
-      });
-
-      if (Object.keys(errors).length) return;
-
-      const label = cpForm.querySelector("[data-cp-submit-label]");
-      const btn = cpForm.querySelector(".ge-cp-form__submit");
-      if (label) label.textContent = "Sending";
-      if (btn) btn.disabled = true;
-      setTimeout(function () {
-        cpForm.hidden = true;
-        cpSuccess.hidden = false;
-        if (label) label.textContent = "Submit Now";
-        if (btn) btn.disabled = false;
-        cpForm.reset();
-      }, 600);
-    });
-
-    if (cpReset) {
-      cpReset.addEventListener("click", function () {
-        cpSuccess.hidden = true;
-        cpForm.hidden = false;
-      });
-    }
-  }
+  /* Homepage + contact page forms are handled by Fluent Forms (WordPress plugin). */
 
   /* About page testimonial carousel */
   const testimonialRoot = document.querySelector("[data-about-testimonials]");

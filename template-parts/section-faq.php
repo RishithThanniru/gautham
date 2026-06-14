@@ -24,8 +24,8 @@
         </div>
         <div class="ge-faq__info ge-reveal">
           <span class="ge-faq__info-icon"><?php echo ge_lucide_icon('headphones'); ?></span>
-          <h3>Lifetime After-Care</h3>
-          <p>Dedicated point of contact for warranty, replacement, and guidance.</p>
+          <h3>After-Sales Support</h3>
+          <p>Warranty help, replacement coordination, and practical guidance when you need it.</p>
         </div>
       </div>
     </div>

@@ -10,12 +10,13 @@ if (!$brand) {
   exit;
 }
 
+ge_set_brand_template_data($brand);
+
 get_header();
 ?>
 
 <main id="primary" class="ge-brand-page">
   <?php
-  set_query_var('ge_brand_data', $brand);
   get_template_part('template-parts/page-brand-hero');
   get_template_part('template-parts/page-brand-range');
   get_template_part('template-parts/page-brand-series');

@@ -40,6 +40,7 @@ function ge_sanitize_site_options($input)
     }
     if ($key === 'fluent_form_id') {
       $clean[$key] = absint($input[$key]);
+      ge_flush_fluent_field_map_cache();
       continue;
     }
     if (strpos($key, '_a') !== false || in_array($key, array('about_body', 'address', 'contact_intro'), true)) {
@@ -93,10 +94,30 @@ function ge_render_settings_page()
           <td><textarea name="ge_site_options[address]" id="ge_address" class="large-text" rows="3"><?php echo esc_textarea($options['address']); ?></textarea></td>
         </tr>
         <tr>
-          <th scope="row"><label for="ge_fluent_form_id"><?php esc_html_e('Fluent Form ID', 'gautam-enterprises'); ?></label></th>
+          <th scope="row"><label for="ge_fluent_form_id"><?php esc_html_e('Contact Form (Fluent Forms)', 'gautam-enterprises'); ?></label></th>
           <td>
-            <input name="ge_site_options[fluent_form_id]" id="ge_fluent_form_id" type="number" min="0" class="small-text" value="<?php echo esc_attr($options['fluent_form_id']); ?>">
-            <p class="description"><?php esc_html_e('Leave empty to use the built-in demo form until Fluent Forms is set up.', 'gautam-enterprises'); ?></p>
+            <?php
+            $choices = ge_get_fluent_form_choices();
+            if ($choices) :
+              ?>
+              <select name="ge_site_options[fluent_form_id]" id="ge_fluent_form_id">
+                <option value="0"><?php esc_html_e('— Select a form —', 'gautam-enterprises'); ?></option>
+                <?php foreach ($choices as $id => $title) : ?>
+                  <option value="<?php echo esc_attr($id); ?>"<?php selected((int) $options['fluent_form_id'], (int) $id); ?>>
+                    <?php echo esc_html($title . ' (ID ' . $id . ')'); ?>
+                  </option>
+                <?php endforeach; ?>
+              </select>
+              <p class="description">
+                <?php esc_html_e('Used on the homepage contact section and the Contact page. Create or edit forms under Fluent Forms → All Forms.', 'gautam-enterprises'); ?>
+                <a href="<?php echo esc_url(admin_url('admin.php?page=fluent_forms')); ?>"><?php esc_html_e('Open Fluent Forms', 'gautam-enterprises'); ?></a>
+              </p>
+            <?php else : ?>
+              <input name="ge_site_options[fluent_form_id]" id="ge_fluent_form_id" type="number" min="0" class="small-text" value="<?php echo esc_attr($options['fluent_form_id']); ?>">
+              <p class="description">
+                <?php esc_html_e('Install Fluent Forms, create a contact form, then refresh this page to pick it from a dropdown.', 'gautam-enterprises'); ?>
+              </p>
+            <?php endif; ?>
           </td>
         </tr>
       </table>

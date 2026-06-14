@@ -8,6 +8,7 @@ get_header();
 <main id="primary" class="ge-about-page">
   <?php get_template_part('template-parts/page-about-hero'); ?>
   <?php get_template_part('template-parts/page-about-who'); ?>
+  <?php get_template_part('template-parts/page-about-story'); ?>
   <?php get_template_part('template-parts/page-about-features'); ?>
   <?php get_template_part('template-parts/page-about-commitment'); ?>
   <?php get_template_part('template-parts/page-about-testimonials'); ?>

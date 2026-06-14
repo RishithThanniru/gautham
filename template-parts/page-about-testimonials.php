@@ -32,7 +32,7 @@ $logos = ge_get_about_brand_logos();
             <div class="ge-ap-testimonials__rule" aria-hidden="true"></div>
             <div class="ge-ap-testimonials__meta">
               <div class="ge-ap-testimonials__person">
-                <?php ge_image($t['avatar'], $t['name'], array('class' => 'ge-ap-testimonials__avatar', 'width' => '56', 'height' => '56')); ?>
+                <div class="ge-ap-testimonials__avatar" aria-hidden="true"></div>
                 <div>
                   <p class="ge-ap-testimonials__name"><?php echo esc_html($t['name']); ?></p>
                   <p class="ge-ap-testimonials__role"><?php echo esc_html($t['role']); ?></p>

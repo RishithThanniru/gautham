@@ -1,18 +1,15 @@
 <?php
-$logos = array(
-  array('name' => 'Honeywell', 'src' => 'assets/images/logo-honeywell.png'),
-  array('name' => 'Atomberg', 'src' => 'assets/images/logo-atomberg.svg'),
-  array('name' => 'Luker', 'src' => 'assets/images/logo-luker.svg'),
-  array('name' => 'Polycab', 'src' => 'assets/images/logo-polycab.png'),
-);
-$loop = array_merge($logos, $logos, $logos);
+$clients = ge_get_client_marquee_items();
+$loop = array_merge($clients, $clients, $clients);
 ?>
-<section class="ge-marquee" aria-label="Partner brands">
-  <div class="ge-marquee__label">We're proud to partner with best-in-class brands</div>
+
+<section class="ge-marquee ge-reveal" aria-label="Our clients">
+  <div class="ge-marquee__label">Some of Our Esteemed Clients</div>
+
   <div class="ge-marquee__wrap">
     <div class="ge-marquee__track">
-      <?php foreach ($loop as $i => $logo) : ?>
-        <img src="<?php echo esc_url(ge_asset_uri($logo['src'])); ?>" alt="<?php echo esc_attr($logo['name']); ?>" loading="lazy">
+      <?php foreach ($loop as $client) : ?>
+        <span class="ge-marquee__item"><?php echo esc_html($client); ?></span>
       <?php endforeach; ?>
     </div>
   </div>

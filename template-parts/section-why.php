@@ -16,7 +16,7 @@ $stats = ge_get_why_stats();
           Trusted supply partner for every <span class="ge-text-brand">project &amp; purchase.</span>
         </h2>
         <p class="ge-why__lead">
-          From the first quote to the final delivery — we supply homes, hotels and workplaces with genuine electrical products backed by 15+ years of brand trust.
+          From the first quote to the final delivery — we supply homes, hotels and workplaces with genuine electrical products backed by 5+ years of brand trust across South India.
         </p>
         <div class="ge-why__cards">
           <?php foreach ($values as $value) : ?>

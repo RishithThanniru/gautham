@@ -1,5 +1,5 @@
 <?php
-$brand = get_query_var('ge_brand_data');
+$brand = ge_get_brand_template_data();
 if (!$brand || empty($brand['series'])) {
   return;
 }

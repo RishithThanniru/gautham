@@ -7,7 +7,7 @@ $home = esc_url(home_url('/'));
     <div>
       <span class="ge-ap-cta__eyebrow">
         <?php echo ge_lucide_icon('sparkles'); ?>
-        Authorised Dealer
+        Multi-Brand Dealer
       </span>
       <h2 class="ge-ap-cta__title">Planning a build or renovation? Let's spec it together.</h2>
     </div>

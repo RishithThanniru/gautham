@@ -1,4 +1,4 @@
-<?php $features = array('Authorized Multi-Brand Dealer', 'On-Site Consultation', 'Bulk & Project Pricing', 'After-Sales Service'); ?>
+<?php $features = array('Multi-Brand Electrical Dealer', 'On-Site Consultation', 'Bulk & Project Pricing', 'After-Sales Service'); ?>
 <section class="ge-about ge-section-light ge-reveal" id="about" data-marker="about">
   <div class="ge-about__wash" aria-hidden="true"></div>
   <?php ge_image('assets/images/line-art-bg.png', '', array('class' => 'ge-about__lineart', 'loading' => 'lazy')); ?>

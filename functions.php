@@ -5,14 +5,17 @@
 
 require_once get_template_directory() . '/inc/helpers.php';
 require_once get_template_directory() . '/inc/cms.php';
+require_once get_template_directory() . '/inc/forms.php';
 require_once get_template_directory() . '/inc/data.php';
 require_once get_template_directory() . '/inc/brand-data.php';
+require_once get_template_directory() . '/inc/cable-management-data.php';
 require_once get_template_directory() . '/inc/brand-routing.php';
+require_once get_template_directory() . '/inc/blog.php';
 require_once get_template_directory() . '/inc/nav.php';
 require_once get_template_directory() . '/inc/admin-settings.php';
 require_once get_template_directory() . '/inc/acf-fields.php';
 
-define('GE_THEME_VERSION', '2.5.0');
+define('GE_THEME_VERSION', '2.9.3');
 
 function ge_enqueue_assets()
 {
@@ -95,13 +98,27 @@ function ge_about_page_meta()
     return;
   }
 
-  $description = 'Gautham Enterprises has powered homes, offices and worksites across Telangana for over 15 years — your authorised dealer for Honeywell, Atomberg, Luker and Polycab.';
+  $description = 'Gautham Enterprises has powered homes, offices and worksites across South India since 2021 — Luker authorised dealer and dealer for Honeywell, Atomberg and Polycab.';
   echo '<meta name="description" content="' . esc_attr($description) . '">' . "\n";
   echo '<meta property="og:title" content="About Us — Gautham Enterprises">' . "\n";
   echo '<meta property="og:description" content="From a neighbourhood counter to a trusted multi-brand electrical destination — discover the story, values and people behind Gautham Enterprises.">' . "\n";
   echo '<meta property="og:type" content="website">' . "\n";
 }
 add_action('wp_head', 'ge_about_page_meta', 5);
+
+function ge_cable_management_page_meta()
+{
+  if (!ge_is_cable_management_page() || ge_rank_math_active()) {
+    return;
+  }
+
+  $description = 'Honeywell MK cable management systems — floor distribution, raceways, access outlets, Premier and Prestige trunking, and desk pop-up solutions from Gautham Enterprises.';
+  echo '<meta name="description" content="' . esc_attr($description) . '">' . "\n";
+  echo '<meta property="og:title" content="Honeywell Cable Management — Gautham Enterprises">' . "\n";
+  echo '<meta property="og:description" content="' . esc_attr($description) . '">' . "\n";
+  echo '<meta property="og:type" content="website">' . "\n";
+}
+add_action('wp_head', 'ge_cable_management_page_meta', 5);
 
 function ge_brand_page_meta()
 {
@@ -122,6 +139,20 @@ function ge_brand_page_meta()
   echo '<meta property="og:type" content="website">' . "\n";
 }
 add_action('wp_head', 'ge_brand_page_meta', 5);
+
+function ge_blog_page_meta()
+{
+  if (!ge_is_blog_context() || ge_rank_math_active()) {
+    return;
+  }
+
+  $description = 'Guides, product insights and electrical trade updates from Gautham Enterprises — Honeywell, Luker, Atomberg and Polycab supply across South India.';
+  echo '<meta name="description" content="' . esc_attr($description) . '">' . "\n";
+  echo '<meta property="og:title" content="Blog — Gautham Enterprises">' . "\n";
+  echo '<meta property="og:description" content="' . esc_attr($description) . '">' . "\n";
+  echo '<meta property="og:type" content="website">' . "\n";
+}
+add_action('wp_head', 'ge_blog_page_meta', 5);
 
 function ge_faq_schema()
 {
@@ -166,6 +197,13 @@ function ge_body_classes($classes)
   }
   if (is_page('about')) {
     $classes[] = 'ge-about-page-body';
+  }
+  if (ge_is_blog_context()) {
+    $classes[] = 'ge-blog-page-body';
+  }
+  if (ge_is_cable_management_page()) {
+    $classes[] = 'ge-brand-page-body';
+    $classes[] = 'ge-cable-management-page-body';
   }
   if (ge_is_brand_page()) {
     $classes[] = 'ge-brand-page-body';

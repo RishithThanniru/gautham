@@ -175,3 +175,24 @@ function ge_lucide_icon($name, $class = '')
   $class = trim('ge-lucide ' . $class);
   return '<i data-lucide="' . esc_attr($name) . '" class="' . esc_attr($class) . '" aria-hidden="true"></i>';
 }
+
+/**
+ * Pass brand / catalogue page data into template parts (arrays cannot use WP query vars).
+ */
+function ge_set_brand_template_data($data)
+{
+  if (!is_array($data)) {
+    return;
+  }
+
+  $GLOBALS['ge_brand_template_data'] = $data;
+}
+
+function ge_get_brand_template_data()
+{
+  if (!empty($GLOBALS['ge_brand_template_data']) && is_array($GLOBALS['ge_brand_template_data'])) {
+    return $GLOBALS['ge_brand_template_data'];
+  }
+
+  return null;
+}

@@ -5,7 +5,7 @@
     <div class="ge-brands__head">
       <div class="ge-brands__divider-row">
         <span aria-hidden="true"></span>
-        <span class="ge-eyebrow"><?php echo ge_lucide_icon('cable'); ?> Authorised Brands</span>
+        <span class="ge-eyebrow"><?php echo ge_lucide_icon('cable'); ?> Brand Partners</span>
         <span aria-hidden="true"></span>
       </div>
       <h2 class="ge-section-title ge-section-title--lg">

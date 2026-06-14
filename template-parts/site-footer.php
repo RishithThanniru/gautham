@@ -6,9 +6,7 @@ $useful_links = array(
 
   array('label' => 'About Us', 'href' => home_url('/about')),
 
-  array('label' => 'Projects', 'href' => home_url('/#projects')),
-
-  array('label' => 'Spaces', 'href' => home_url('/#spaces')),
+  array('label' => 'Blog', 'href' => ge_get_blog_url()),
 
   array('label' => 'Contact Us', 'href' => home_url('/contact')),
 
@@ -16,9 +14,9 @@ $useful_links = array(
 
 $brand_links = array(
 
-  array('label' => 'Honeywell Switches', 'href' => home_url('/brands/honeywell')),
-
   array('label' => 'Luker Lighting', 'href' => home_url('/brands/luker')),
+
+  array('label' => 'Honeywell Switches', 'href' => home_url('/brands/honeywell')),
 
   array('label' => 'Atomberg Fans', 'href' => home_url('/brands/atomberg')),
 
@@ -78,7 +76,7 @@ $brand_links = array(
 
         <p class="ge-footer__blurb">
 
-          Trusted electrical partner since 2008 — premium switches, lighting, BLDC fans and certified wiring for homes, hotels and factories.
+          Trusted electrical partner since 2021 — premium switches, lighting, BLDC fans and certified wiring for homes, hotels and factories across South India.
 
         </p>
 
@@ -140,7 +138,7 @@ $brand_links = array(
 
         <ul>
 
-          <li><?php echo ge_lucide_icon('map-pin'); ?><span><?php echo ge_get_address_html(); ?></span></li>
+          <li><?php echo ge_lucide_icon('map-pin'); ?><span><?php if (ge_get_map_url()) : ?><a href="<?php echo esc_url(ge_get_map_url()); ?>" target="_blank" rel="noopener noreferrer"><?php echo ge_get_address_html(); ?></a><?php else : ?><?php echo ge_get_address_html(); ?><?php endif; ?></span></li>
 
           <li><?php echo ge_lucide_icon('phone'); ?><a href="tel:<?php echo esc_attr(preg_replace('/\s+/', '', ge_get_phone())); ?>"><?php echo esc_html(ge_get_phone()); ?></a></li>
 

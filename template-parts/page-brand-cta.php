@@ -1,10 +1,11 @@
 <?php
-$brand = get_query_var('ge_brand_data');
+$brand = ge_get_brand_template_data();
 if (!$brand) {
   return;
 }
 
 $home = esc_url(home_url('/'));
+$badge = !empty($brand['dealer_badge']) ? $brand['dealer_badge'] : 'Dealer';
 ?>
 
 <section class="ge-bp-cta">
@@ -12,7 +13,7 @@ $home = esc_url(home_url('/'));
     <div>
       <span class="ge-bp-cta__eyebrow">
         <?php echo ge_lucide_icon('sparkles'); ?>
-        Authorised Dealer
+        <?php echo esc_html($badge); ?>
       </span>
       <h2 class="ge-bp-cta__title"><?php echo esc_html($brand['cta_title']); ?></h2>
     </div>

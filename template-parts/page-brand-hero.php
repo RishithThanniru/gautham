@@ -1,5 +1,5 @@
 <?php
-$brand = get_query_var('ge_brand_data');
+$brand = ge_get_brand_template_data();
 if (!$brand) {
   return;
 }
@@ -36,6 +36,10 @@ $has_video = ge_asset_exists($brand['hero_video']) || ge_asset_json_path($brand[
         <nav class="ge-bp-hero__crumbs" aria-label="Breadcrumb">
           <a href="<?php echo $home; ?>">Home</a>
           <span class="ge-bp-hero__crumb-dot" aria-hidden="true"></span>
+          <?php if (!empty($brand['parent_crumb'])) : ?>
+            <a href="<?php echo esc_url($brand['parent_crumb']['url']); ?>"><?php echo esc_html($brand['parent_crumb']['label']); ?></a>
+            <span class="ge-bp-hero__crumb-dot" aria-hidden="true"></span>
+          <?php endif; ?>
           <span><?php echo esc_html($brand['breadcrumb']); ?></span>
         </nav>
         <p class="ge-bp-hero__tagline"><?php echo esc_html($brand['hero_tagline']); ?></p>
