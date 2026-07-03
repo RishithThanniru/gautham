@@ -2605,6 +2605,7 @@ body.admin-bar.ge-about-page-body .ge-ap-hero .ge-nav {
 @media (min-width: 640px) {
   .ge-cp-form__fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.ge-cp-form__fields[hidden] { display: none !important; }
 .ge-cp-form__field--full { margin-top: 1.25rem; }
 
 .ge-cp-form__field input,
@@ -2668,11 +2669,23 @@ body.admin-bar.ge-about-page-body .ge-ap-hero .ge-nav {
 .ge-cp-form__submit:hover { filter: brightness(1.05); }
 .ge-cp-form__submit:disabled { opacity: .6; cursor: wait; }
 .ge-cp-form__submit .ge-lucide { width: 1rem; height: 1rem; }
+.ge-cp-form__submit[hidden] { display: none !important; }
 @media (min-width: 640px) { .ge-cp-form__submit { width: auto; } }
 
+.ge-cp-form__form {
+  position: relative;
+  min-height: 480px;
+}
+
 .ge-cp-form__success {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+  width: calc(100% - 2rem);
+  max-width: 26rem;
   display: flex;
-  min-height: 520px;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -2681,6 +2694,7 @@ body.admin-bar.ge-about-page-body .ge-ap-hero .ge-nav {
   padding: 2.5rem;
   text-align: center;
   color: white;
+  box-shadow: 0 25px 70px rgba(0,0,0,.35);
 }
 .ge-cp-form__success[hidden] { display: none !important; }
 .ge-cp-form__success .ge-lucide {

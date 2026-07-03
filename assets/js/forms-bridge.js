@@ -144,6 +144,14 @@
     if (!form || !success) return;
 
     var requireInquiry = !!form.querySelector('[name="inquiry"]');
+    var autoResetTimer = null;
+
+    function toggleSuccess(showSuccess) {
+      form.querySelectorAll(".ge-cp-form__fields, .ge-cp-form__field--full, .ge-cp-form__submit").forEach(function (el) {
+        el.hidden = showSuccess;
+      });
+      success.hidden = !showSuccess;
+    }
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -169,9 +177,12 @@
           if (!json || !json.success) {
             throw new Error((json && json.data && json.data.message) || "Submission failed");
           }
-          form.hidden = true;
-          success.hidden = false;
+          toggleSuccess(true);
           form.reset();
+          clearTimeout(autoResetTimer);
+          autoResetTimer = setTimeout(function () {
+            toggleSuccess(false);
+          }, 3000);
         })
         .catch(function () {
           alert("Sorry, something went wrong. Please call or email us directly.");
@@ -184,8 +195,8 @@
 
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
-        success.hidden = true;
-        form.hidden = false;
+        clearTimeout(autoResetTimer);
+        toggleSuccess(false);
       });
     }
   }
