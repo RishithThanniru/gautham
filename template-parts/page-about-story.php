@@ -33,9 +33,9 @@ $map_url = ge_get_map_url();
       <h3>Visit us</h3>
       <p class="ge-ap-story__company">Gautham Enterprise Pvt Ltd</p>
       <address>
-        Shop No-141/13, Durga Bhavan, Near Bible House,<br>
-        RP Road, Rashtrapati Road,<br>
-        Secunderabad-500003, Telangana
+        5-149, Hyderabad - Ramagundam Rd,<br>
+        Hyder Basti, Hyderbasthi, Ranigunj,<br>
+        Secunderabad, Telangana 500003
       </address>
       <?php if ($map_url) : ?>
         <a href="<?php echo esc_url($map_url); ?>" class="ge-ap-btn ge-ap-btn--ink ge-ap-story__map" target="_blank" rel="noopener noreferrer">

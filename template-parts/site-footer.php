@@ -82,13 +82,13 @@ $brand_links = array(
 
         <div class="ge-footer__social">
 
-          <a href="#" aria-label="Facebook"><?php echo ge_lucide_icon('facebook'); ?></a>
+          <a href="https://www.facebook.com/GauthamEnterprises" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><?php echo ge_lucide_icon('facebook'); ?></a>
 
-          <a href="#" aria-label="Instagram"><?php echo ge_lucide_icon('instagram'); ?></a>
+          <a href="https://www.instagram.com/gauthamenterprises/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><?php echo ge_lucide_icon('instagram'); ?></a>
 
-          <a href="#" aria-label="LinkedIn"><?php echo ge_lucide_icon('linkedin'); ?></a>
+          <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><?php echo ge_lucide_icon('linkedin'); ?></a>
 
-          <a href="#" aria-label="YouTube"><?php echo ge_lucide_icon('youtube'); ?></a>
+          <a href="#" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><?php echo ge_lucide_icon('youtube'); ?></a>
 
         </div>
 

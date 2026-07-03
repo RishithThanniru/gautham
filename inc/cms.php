@@ -28,8 +28,8 @@ function ge_default_site_options()
   return array(
     'phone' => '+91 9493216954',
     'email' => 'gautamentp55@gmail.com',
-    'address' => "Gautham Enterprises\nShop No-141/13, Durga Bhavan, Near Bible House, RP Road, Rashtrapati Road, Secunderabad-500003, Telangana",
-    'address_map_url' => 'https://maps.app.goo.gl/vFNmy3hhT9cWcFDk9',
+    'address' => "Gautham Enterprises\n5-149, Hyderabad - Ramagundam Rd, Hyder Basti, Hyderbasthi, Ranigunj, Secunderabad, Telangana 500003",
+    'address_map_url' => 'https://maps.app.goo.gl/33wqrgZtbyePuTrk7',
     'fluent_form_id' => '',
     'about_title' => 'Trusted Brands, Expert Advice & Honest Service.',
     'about_body' => 'Since 2021, Gautham Enterprises has powered homes, offices, and worksites across South India with authentic electrical products from the brands India trusts — Honeywell, Luker, Atomberg, and Polycab. We pair premium inventory with on-floor guidance so every switch, light, and wire you take home is right for the job.',
@@ -38,7 +38,7 @@ function ge_default_site_options()
     'support_email' => 'gautamentp55@gmail.com',
     'phone_alt' => '',
     'contact_page_tagline' => 'Wiring stronger, safer, brighter spaces — one conversation at a time.',
-    'contact_card_location' => "Shop No-141/13, Durga Bhavan, Near Bible House, RP Road, Rashtrapati Road, Secunderabad-500003, Telangana",
+    'contact_card_location' => "5-149, Hyderabad - Ramagundam Rd, Hyder Basti, Hyderbasthi, Ranigunj, Secunderabad, Telangana 500003",
     'contact_phone_primary' => '+91 9493216954',
     'contact_phone_secondary' => '',
     'contact_page_heading' => "Have questions or ideas to share? We're just a message away — feel free to reach out anytime.",
@@ -93,12 +93,12 @@ function ge_get_email()
 
 function ge_get_address_html()
 {
-  return nl2br(esc_html(ge_field('address', "Shop No-141/13, Durga Bhavan, Near Bible House, RP Road, Rashtrapati Road, Secunderabad-500003, Telangana")));
+  return nl2br(esc_html(ge_field('address', "5-149, Hyderabad - Ramagundam Rd, Hyder Basti, Hyderbasthi, Ranigunj, Secunderabad, Telangana 500003")));
 }
 
 function ge_get_map_url()
 {
-  return ge_field('address_map_url', 'https://maps.app.goo.gl/vFNmy3hhT9cWcFDk9');
+  return ge_field('address_map_url', 'https://maps.app.goo.gl/33wqrgZtbyePuTrk7');
 }
 
 function ge_seed_site_options()

@@ -224,7 +224,7 @@ function ge_create_policy_pages()
 <p>You may contact us at any time to:</p>
 <ul><li>Request access to your information</li><li>Correct inaccurate information</li><li>Request deletion of your information where applicable</li></ul>
 <h2>Contact Us</h2>
-<p>Gautham Enterprises<br>Shop No-141/13, Durga Bhavan, Near Bible House, RP Road, Rashtrapati Road, Secunderabad-500003, Telangana<br>Phone: +91 9493216954<br>Email: gautamentp55@gmail.com</p>
+<p>Gautham Enterprises<br>5-149, Hyderabad - Ramagundam Rd, Hyder Basti, Hyderbasthi, Ranigunj, Secunderabad, Telangana 500003<br>Phone: +91 9493216954<br>Email: gautamentp55@gmail.com</p>
 <p>By using this website, you agree to this Privacy Policy.</p>',
     ),
     array(
