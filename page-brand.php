@@ -15,7 +15,7 @@ ge_set_brand_template_data($brand);
 get_header();
 ?>
 
-<main id="primary" class="ge-brand-page<?php echo !empty($brand['seo']) ? ' ge-brand-page--seo' : ''; ?>">
+<main id="primary" class="ge-brand-page ge-brand-page--<?php echo esc_attr($brand['slug']); ?><?php echo !empty($brand['seo']) ? ' ge-brand-page--seo' : ''; ?>">
   <?php
   get_template_part('template-parts/page-brand-hero');
   get_template_part('template-parts/page-brand-seo');

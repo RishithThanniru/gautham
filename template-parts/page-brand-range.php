@@ -5,11 +5,12 @@ if (!$brand) {
 }
 
 $home = esc_url(home_url('/'));
+$has_headline = !empty($brand['range_headline']);
 ?>
 
 <section class="ge-bp-range">
   <div class="ge-container">
-    <div class="ge-bp-range__head">
+    <div class="ge-bp-range__head<?php echo $has_headline ? '' : ' ge-bp-range__head--bare'; ?>">
       <div class="ge-bp-range__label-col">
         <div class="ge-bp-range__label">
           <span class="ge-bp-range__slash">\</span>
@@ -17,7 +18,7 @@ $home = esc_url(home_url('/'));
           <span class="ge-bp-range__slash">\</span>
         </div>
       </div>
-      <?php if (!empty($brand['range_headline'])) : ?>
+      <?php if ($has_headline) : ?>
       <div class="ge-bp-range__title-col">
         <h2 class="ge-bp-range__title"><?php echo esc_html($brand['range_headline']); ?></h2>
       </div>

@@ -43,6 +43,11 @@ function ge_brand_faq_entry($q, $a)
   return compact('q', 'a');
 }
 
+function ge_brand_seo_feature($label, $text, $icon = 'badge-check')
+{
+  return compact('label', 'text', 'icon');
+}
+
 function ge_brand_page_honeywell()
 {
   return array(
@@ -68,11 +73,11 @@ function ge_brand_page_honeywell()
         array(
           'title' => 'Why Choose Gautham Enterprises as Your Honeywell Switches Authorized Dealer',
           'items' => array(
-            '100% genuine Honeywell products',
-            'Wide range for residential, commercial & industrial use',
-            'Competitive pricing with dealer-level support',
-            'Reliable after-sales service and warranty assistance',
-            'Timely delivery and installation guidance',
+            ge_brand_seo_feature('100% genuine', 'Honeywell products', 'shield-check'),
+            ge_brand_seo_feature('Wide range', 'for residential, commercial & industrial use', 'home'),
+            ge_brand_seo_feature('Competitive pricing', 'with dealer-level support', 'tag'),
+            ge_brand_seo_feature('Reliable after-sales', 'service and warranty assistance', 'headphones'),
+            ge_brand_seo_feature('Timely delivery', 'and installation guidance', 'truck'),
           ),
         ),
       ),
@@ -137,12 +142,12 @@ function ge_brand_page_atomberg()
         array(
           'title' => 'Why Choose Gautham Enterprises as Your Atomberg Authorized Dealer',
           'items' => array(
-            '100% genuine Atomberg BLDC Fans',
-            'Up to 65% energy savings compared to conventional fans',
-            'Remote/app-controlled smart models available',
-            'Suitable for residential, commercial & industrial use',
-            'Genuine warranty and reliable after-sales support',
-            'Competitive dealer pricing with fast delivery',
+            ge_brand_seo_feature('100% genuine', 'Atomberg BLDC Fans', 'shield-check'),
+            ge_brand_seo_feature('Up to 65% energy savings', 'compared to conventional fans', 'zap'),
+            ge_brand_seo_feature('Remote/app-controlled', 'smart models available', 'smartphone'),
+            ge_brand_seo_feature('Suitable for residential,', 'commercial & industrial use', 'home'),
+            ge_brand_seo_feature('Genuine warranty and', 'reliable after-sales support', 'badge-check'),
+            ge_brand_seo_feature('Competitive dealer pricing', 'with fast delivery', 'truck'),
           ),
         ),
       ),
@@ -209,30 +214,33 @@ function ge_brand_page_luker()
           'title' => 'Why Buy From an Authorized Luker Dealer?',
           'intro' => 'Purchasing from an authorized Luker dealer in Hyderabad like Gautham Enterprises ensures:',
           'items' => array(
-            array('label' => '100% Genuine Products', 'text' => 'Sourced directly from Luker, never duplicates'),
-            array('label' => 'Manufacturer Warranty', 'text' => 'Full coverage and after-sales support'),
-            array('label' => 'Energy-Efficient Range', 'text' => 'Modern, sustainable electrical solutions'),
-            array('label' => 'Expert Recommendations', 'text' => 'Right products for your exact requirement and budget'),
-            array('label' => 'Bulk & Project Pricing', 'text' => 'Competitive rates for large orders'),
+            ge_brand_seo_feature('100% Genuine Products', 'Sourced directly from Luker, never duplicates', 'shield-check'),
+            ge_brand_seo_feature('Manufacturer Warranty', 'Full coverage and after-sales support', 'badge-check'),
+            ge_brand_seo_feature('Energy-Efficient Range', 'Modern, sustainable electrical solutions', 'leaf'),
+            ge_brand_seo_feature('Bulk & Project Pricing', 'Competitive rates for large orders', 'tag'),
+            ge_brand_seo_feature('Reliable Service', 'Expert guidance for the right product and setup', 'handshake'),
           ),
         ),
         array(
+          'icon' => 'building-2',
           'title' => 'About Gautham Enterprises',
           'paragraphs' => array(
             'Gautham Enterprises has built a reputation as a dependable Luker Authorized Dealer, serving homeowners, contractors, electricians, and businesses. Our experienced team understands electrical requirements across different project types — from single-home renovations to large-scale commercial and industrial installations — and helps you choose products that deliver both performance and value.',
           ),
         ),
         array(
+          'icon' => 'package',
           'title' => 'Our Range of Luker Products',
           'intro' => 'As your authorized Luker dealer, we stock:',
           'items' => array(
-            array('label' => 'LED Lights & Fixtures', 'text' => 'Indoor and outdoor lighting solutions'),
-            array('label' => 'Ceiling, Wall & Exhaust Fans', 'text' => 'Durable, energy-efficient designs'),
-            array('label' => 'Modular Switches & Sockets', 'text' => 'Sleek, safe, modern designs'),
-            array('label' => 'Wiring Accessories & Electrical Fittings', 'text' => 'Complete installation support'),
+            ge_brand_seo_feature('LED Lights & Fixtures', 'Indoor and outdoor lighting solutions', 'lightbulb'),
+            ge_brand_seo_feature('Ceiling, Wall & Exhaust Fans', 'Durable, energy-efficient designs', 'fan'),
+            ge_brand_seo_feature('Modular Switches & Sockets', 'Sleek, safe, modern designs', 'toggle-left'),
+            ge_brand_seo_feature('Wiring Accessories & Electrical Fittings', 'Complete installation support', 'cable'),
           ),
         ),
         array(
+          'icon' => 'users',
           'title' => 'Who We Serve',
           'items' => array(
             'Homeowners renovating or building new homes',
@@ -242,19 +250,21 @@ function ge_brand_page_luker()
           ),
         ),
         array(
+          'icon' => 'award',
           'title' => 'Why Choose Gautham Enterprises as Your Luker Authorized Dealer',
           'table' => array(
             'headers' => array('Feature', 'Benefit'),
             'rows' => array(
-              array('Authorized Dealership', 'Guaranteed genuine Luker products'),
-              array('Experienced Team', 'Right product guidance every time'),
-              array('Competitive Pricing', 'Best value for residential & bulk orders'),
-              array('Reliable Supply', 'Timely delivery for project deadlines'),
-              array('After-Sales Support', 'Warranty assistance & service'),
+              array('Authorized Dealership', 'Guaranteed genuine Luker products', 'shield-check'),
+              array('Experienced Team', 'Right product guidance every time', 'users'),
+              array('Competitive Pricing', 'Best value for residential & bulk orders', 'tag'),
+              array('Reliable Supply', 'Timely delivery for project deadlines', 'truck'),
+              array('After-Sales Support', 'Warranty assistance & service', 'headphones'),
             ),
           ),
         ),
       ),
+      'closing' => 'Get in touch with Gautham Enterprises today for genuine Luker products at the best prices.',
     ),
     'categories' => array(
       ge_brand_category_entry('bulbs', 'LED Bulbs & Tubes', 'Energy-efficient LED bulbs and tube lights in warm, neutral and cool whites for every room.', 'assets/images/luker-bulbs.jpg'),
@@ -299,12 +309,12 @@ function ge_brand_page_polycab()
         array(
           'title' => 'Why Choose Gautham Enterprises as Your Polycab Authorized Dealer',
           'items' => array(
-            '100% genuine Polycab wires and cables',
-            'FR/FRLS technology for enhanced electrical safety',
-            'Wide range for residential, commercial & industrial use',
-            'Competitive dealer pricing with bulk order support',
-            'Genuine warranty and reliable after-sales service',
-            'Timely delivery across projects of any scale',
+            ge_brand_seo_feature('100% genuine', 'Polycab wires and cables', 'shield-check'),
+            ge_brand_seo_feature('FR/FRLS technology', 'for enhanced electrical safety', 'zap'),
+            ge_brand_seo_feature('Wide range for', 'residential, commercial & industrial use', 'home'),
+            ge_brand_seo_feature('Competitive dealer', 'pricing with bulk order support', 'indian-rupee'),
+            ge_brand_seo_feature('Genuine warranty and', 'reliable after-sales service', 'badge-check'),
+            ge_brand_seo_feature('Timely delivery across', 'projects of any scale', 'truck'),
           ),
         ),
       ),
