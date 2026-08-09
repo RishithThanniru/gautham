@@ -54,7 +54,7 @@ function ge_brand_page_honeywell()
     'hero_tagline' => 'Authorized Dealer — Premium Honeywell Switching Solutions',
     'hero_video' => 'assets/videos/honeywell-switches-hero-v6.mp4',
     'range_label' => 'Our Service',
-    'range_headline' => 'We offer more than quality switches — we deliver trusted, future-ready spaces.',
+    'range_headline' => '',
     'cta_title' => 'Need genuine Honeywell switches at the best prices?',
     'seo' => array(
       'kicker' => 'Honeywell Switches',
@@ -124,7 +124,7 @@ function ge_brand_page_atomberg()
     'hero_tagline' => 'Authorized Dealer — Atomberg BLDC Fans',
     'hero_video' => 'assets/videos/atomberg-fan-hero-v3.mp4',
     'range_label' => 'Our Range',
-    'range_headline' => 'Whisper-quiet BLDC fans engineered for energy, comfort and silence.',
+    'range_headline' => '',
     'cta_title' => 'Ready to buy genuine Atomberg BLDC Fans?',
     'seo' => array(
       'kicker' => 'Atomberg BLDC Fans',
@@ -196,7 +196,7 @@ function ge_brand_page_luker()
     'hero_tagline' => 'Authorized Dealer — Premium Luker Lighting Solutions',
     'hero_video' => 'assets/videos/luker-lighting-hero.mp4',
     'range_label' => 'Our Range',
-    'range_headline' => 'Architectural lighting that choreographs atmosphere — indoors, outdoors and everywhere between.',
+    'range_headline' => '',
     'cta_title' => 'Specifying lighting for an entire project?',
     'seo' => array(
       'kicker' => 'Luker Authorized Dealer',
@@ -286,7 +286,7 @@ function ge_brand_page_polycab()
     'hero_tagline' => 'Authorized Dealer — Polycab Wires and Cables',
     'hero_video' => 'assets/videos/polycab-wires-hero.mp4',
     'range_label' => 'Our Range',
-    'range_headline' => 'Trusted Polycab wire packs for faster site execution and safer modern installations.',
+    'range_headline' => '',
     'cta_title' => 'Need genuine Polycab wires and cables for your project?',
     'seo' => array(
       'kicker' => 'Polycab Wires and Cables',

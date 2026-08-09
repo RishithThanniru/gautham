@@ -17,9 +17,11 @@ $home = esc_url(home_url('/'));
           <span class="ge-bp-range__slash">\</span>
         </div>
       </div>
+      <?php if (!empty($brand['range_headline'])) : ?>
       <div class="ge-bp-range__title-col">
         <h2 class="ge-bp-range__title"><?php echo esc_html($brand['range_headline']); ?></h2>
       </div>
+      <?php endif; ?>
       <div class="ge-bp-range__deco-col" aria-hidden="true">
         <?php echo ge_lucide_icon('arrow-down-right', 'ge-bp-range__deco'); ?>
       </div>
