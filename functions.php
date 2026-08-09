@@ -115,7 +115,7 @@ require_once get_template_directory() . '/inc/nav.php';
 require_once get_template_directory() . '/inc/admin-settings.php';
 require_once get_template_directory() . '/inc/acf-fields.php';
 
-define('GE_THEME_VERSION', '2.9.6');
+define('GE_THEME_VERSION', '2.9.7');
 
 add_action('init', 'ge_create_policy_pages', 20);
 
@@ -258,17 +258,26 @@ add_action('wp_head', 'ge_blog_page_meta', 5);
 
 function ge_faq_schema()
 {
-  if (!is_front_page()) {
-    return;
+  $faqs = array();
+
+  if (is_front_page()) {
+    $faqs = ge_get_faqs();
+  } elseif (function_exists('ge_is_brand_page') && ge_is_brand_page() && function_exists('ge_get_brand_page')) {
+    $brand = ge_get_brand_page(ge_current_brand_slug());
+    if (!empty($brand['faqs']) && is_array($brand['faqs'])) {
+      $faqs = $brand['faqs'];
+    }
   }
 
-  $faqs = ge_get_faqs();
   if (!$faqs) {
     return;
   }
 
   $entities = array();
   foreach ($faqs as $faq) {
+    if (empty($faq['q']) || empty($faq['a'])) {
+      continue;
+    }
     $entities[] = array(
       '@type' => 'Question',
       'name' => $faq['q'],
@@ -277,6 +286,10 @@ function ge_faq_schema()
         'text' => $faq['a'],
       ),
     );
+  }
+
+  if (!$entities) {
+    return;
   }
 
   $schema = array(

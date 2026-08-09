@@ -38,19 +38,68 @@ function ge_brand_category_entry($id, $name, $desc, $image)
   return compact('id', 'name', 'desc', 'image');
 }
 
+function ge_brand_faq_entry($q, $a)
+{
+  return compact('q', 'a');
+}
+
 function ge_brand_page_honeywell()
 {
   return array(
     'slug' => 'honeywell',
     'name' => 'Honeywell',
-    'dealer_badge' => 'Dealer',
+    'dealer_badge' => 'Authorized Dealer',
     'hero_title' => 'Our Switches',
     'breadcrumb' => 'Our Switches',
-    'hero_tagline' => 'Dealer — Premium Honeywell Switching Solutions',
+    'hero_tagline' => 'Authorized Dealer — Premium Honeywell Switching Solutions',
     'hero_video' => 'assets/videos/honeywell-switches-hero-v6.mp4',
     'range_label' => 'Our Service',
     'range_headline' => 'We offer more than quality switches — we deliver trusted, future-ready spaces.',
-    'cta_title' => 'Need a complete BOQ for your project?',
+    'cta_title' => 'Need genuine Honeywell switches at the best prices?',
+    'seo' => array(
+      'kicker' => 'Honeywell Switches',
+      'title' => 'Honeywell Switches Authorized Dealer – Gautham Enterprises',
+      'paragraphs' => array(
+        'Gautham Enterprises is a trusted Honeywell Switches authorized dealer, serving residential, commercial, and industrial customers with genuine, high-quality electrical switching solutions. As an established name in the electrical products industry, we bring you the complete Honeywell switches range, backed by authenticity, warranty support, and expert guidance.',
+        'Being a certified Honeywell Switches authorized dealer means every product you purchase from us is 100% genuine, sourced directly through official channels — so you get reliable performance, modern design, and long-term durability for your home or business spaces.',
+        'Whether you\'re setting up a new residential project, upgrading a commercial space, or sourcing switches for industrial installations, our team helps you choose the right Honeywell switch models to match your requirements and budget.',
+      ),
+      'sections' => array(
+        array(
+          'title' => 'Why Choose Gautham Enterprises as Your Honeywell Switches Authorized Dealer',
+          'items' => array(
+            '100% genuine Honeywell products',
+            'Wide range for residential, commercial & industrial use',
+            'Competitive pricing with dealer-level support',
+            'Reliable after-sales service and warranty assistance',
+            'Timely delivery and installation guidance',
+          ),
+        ),
+      ),
+      'closing' => 'Get in touch with Gautham Enterprises today for genuine Honeywell switches at the best prices.',
+    ),
+    'faqs' => array(
+      ge_brand_faq_entry(
+        'Is Gautham Enterprises a genuine Honeywell Switches authorized dealer?',
+        'Yes, Gautham Enterprises is an official Honeywell Switches authorized dealer, offering 100% genuine products sourced directly through authorized channels with full warranty support.'
+      ),
+      ge_brand_faq_entry(
+        'What types of Honeywell switches are available through your dealership?',
+        'As an authorized Honeywell switches dealer, we offer a wide range of modular switches, sockets, and switchboard accessories suitable for residential, commercial, and industrial applications.'
+      ),
+      ge_brand_faq_entry(
+        'Do you offer bulk supply for commercial or industrial projects?',
+        'Yes, being a Honeywell Switches authorized dealer, we cater to bulk orders for builders, contractors, and businesses at competitive dealer pricing with timely delivery.'
+      ),
+      ge_brand_faq_entry(
+        'How can I verify that the Honeywell switches I buy are genuine?',
+        'All products purchased from Gautham Enterprises, an authorized Honeywell Switches dealer, come with proper invoices, warranty cards, and authenticity assurance directly from Honeywell.'
+      ),
+      ge_brand_faq_entry(
+        'Do you provide installation support or guidance after purchase?',
+        'Yes, our team assists customers with product selection and installation guidance to ensure your Honeywell switches perform reliably in your home or business setup.'
+      ),
+    ),
     'categories' => array(
       ge_brand_category_entry('blenze', 'Blenze Pro', 'Premium polycarbonate, glass and metal devices with silent operation and fast USB charging.', 'assets/images/hw-blenze.png'),
       ge_brand_category_entry('evo', 'Honeywell EVO', 'Glossy collarless modular range — the perfect blend of quality, price and performance.', 'assets/images/hw-evo.png'),
@@ -69,14 +118,58 @@ function ge_brand_page_atomberg()
   return array(
     'slug' => 'atomberg',
     'name' => 'Atomberg',
-    'dealer_badge' => 'Dealer',
+    'dealer_badge' => 'Authorized Dealer',
     'hero_title' => 'Our Fans',
     'breadcrumb' => 'Our Fans',
-    'hero_tagline' => 'Dealer — Atomberg BLDC Fans',
+    'hero_tagline' => 'Authorized Dealer — Atomberg BLDC Fans',
     'hero_video' => 'assets/videos/atomberg-fan-hero-v3.mp4',
     'range_label' => 'Our Range',
     'range_headline' => 'Whisper-quiet BLDC fans engineered for energy, comfort and silence.',
-    'cta_title' => 'Outfitting an entire project with Atomberg fans?',
+    'cta_title' => 'Ready to buy genuine Atomberg BLDC Fans?',
+    'seo' => array(
+      'kicker' => 'Atomberg BLDC Fans',
+      'title' => 'Atomberg BLDC Fans – Authorized Dealer | Gautham Enterprises',
+      'paragraphs' => array(
+        'Gautham Enterprises is a certified Atomberg Authorized Dealer, bringing you India\'s most energy-efficient Atomberg BLDC Fans for residential, commercial, and industrial spaces. As an official Atomberg Authorized Dealer, we ensure every fan you purchase is 100% genuine, backed by manufacturer warranty and after-sales support.',
+        'Atomberg BLDC Fans are known for their superior energy savings, whisper-quiet performance, and smart remote-control features — making them a preferred choice for modern homes and offices looking to cut electricity costs without compromising on airflow. Being a trusted Atomberg BLDC Fans dealer, we stock the complete range so you can choose the model that best fits your space and budget.',
+      ),
+      'sections' => array(
+        array(
+          'title' => 'Why Choose Gautham Enterprises as Your Atomberg Authorized Dealer',
+          'items' => array(
+            '100% genuine Atomberg BLDC Fans',
+            'Up to 65% energy savings compared to conventional fans',
+            'Remote/app-controlled smart models available',
+            'Suitable for residential, commercial & industrial use',
+            'Genuine warranty and reliable after-sales support',
+            'Competitive dealer pricing with fast delivery',
+          ),
+        ),
+      ),
+      'closing' => 'Get in touch with Gautham Enterprises today to buy genuine Atomberg BLDC Fans at the best prices.',
+    ),
+    'faqs' => array(
+      ge_brand_faq_entry(
+        'Is Gautham Enterprises an authorized Atomberg dealer?',
+        'Yes, Gautham Enterprises is a certified Atomberg Authorized Dealer, offering 100% genuine Atomberg BLDC Fans with full manufacturer warranty and support.'
+      ),
+      ge_brand_faq_entry(
+        'What makes Atomberg BLDC Fans different from regular ceiling fans?',
+        'Atomberg BLDC Fans use brushless DC motor technology, offering up to 65% energy savings, quieter operation, and smart remote/app control compared to conventional fans.'
+      ),
+      ge_brand_faq_entry(
+        'Do you supply Atomberg BLDC Fans for bulk or commercial projects?',
+        'Yes, as an Atomberg Authorized Dealer, we cater to bulk orders for builders, offices, and businesses at competitive dealer pricing with timely delivery.'
+      ),
+      ge_brand_faq_entry(
+        'Are the Atomberg BLDC Fans you sell genuine with warranty?',
+        'Absolutely. All Atomberg BLDC Fans purchased from Gautham Enterprises, an authorized Atomberg dealer, come with proper invoices and full manufacturer warranty.'
+      ),
+      ge_brand_faq_entry(
+        'Which Atomberg BLDC Fan models are available through your dealership?',
+        'We stock a wide range of Atomberg BLDC Fans, including smart, remote-controlled, and energy-saving models suitable for homes, offices, and industrial spaces.'
+      ),
+    ),
     'categories' => array(
       ge_brand_category_entry('ceiling', 'Ceiling Fans', 'BLDC ceiling fans with up to 65% energy savings, whisper-quiet motors and IoT-ready smart controls.', 'assets/images/atomberg-ceiling.jpg'),
       ge_brand_category_entry('exhaust', 'Exhaust Fans', 'High-suction exhaust fans engineered for kitchens and washrooms — silent, durable, and easy to clean.', 'assets/images/atomberg-exhaust.jpg'),
@@ -97,14 +190,72 @@ function ge_brand_page_luker()
   return array(
     'slug' => 'luker',
     'name' => 'Luker',
-    'dealer_badge' => 'Authorised Dealer',
+    'dealer_badge' => 'Authorized Dealer',
     'hero_title' => 'Our Lighting',
     'breadcrumb' => 'Our Lighting',
-    'hero_tagline' => 'Authorised Dealer — Premium Luker Lighting Solutions',
+    'hero_tagline' => 'Authorized Dealer — Premium Luker Lighting Solutions',
     'hero_video' => 'assets/videos/luker-lighting-hero.mp4',
     'range_label' => 'Our Range',
     'range_headline' => 'Architectural lighting that choreographs atmosphere — indoors, outdoors and everywhere between.',
     'cta_title' => 'Specifying lighting for an entire project?',
+    'seo' => array(
+      'kicker' => 'Luker Authorized Dealer',
+      'title' => 'Luker Authorized Dealer – Gautham Enterprises',
+      'paragraphs' => array(
+        'Looking for a genuine Luker Authorized Dealer you can rely on? Gautham Enterprises is an officially authorized dealer of Luker electrical products, bringing you a complete range of LED lights, fans, switches, and wiring accessories for residential, commercial, and industrial projects. Every product we sell is 100% authentic, energy-efficient, and backed by full manufacturer warranty and quality assurance.',
+      ),
+      'sections' => array(
+        array(
+          'title' => 'Why Buy From an Authorized Luker Dealer?',
+          'intro' => 'Purchasing from an authorized Luker dealer in Hyderabad like Gautham Enterprises ensures:',
+          'items' => array(
+            array('label' => '100% Genuine Products', 'text' => 'Sourced directly from Luker, never duplicates'),
+            array('label' => 'Manufacturer Warranty', 'text' => 'Full coverage and after-sales support'),
+            array('label' => 'Energy-Efficient Range', 'text' => 'Modern, sustainable electrical solutions'),
+            array('label' => 'Expert Recommendations', 'text' => 'Right products for your exact requirement and budget'),
+            array('label' => 'Bulk & Project Pricing', 'text' => 'Competitive rates for large orders'),
+          ),
+        ),
+        array(
+          'title' => 'About Gautham Enterprises',
+          'paragraphs' => array(
+            'Gautham Enterprises has built a reputation as a dependable Luker Authorized Dealer, serving homeowners, contractors, electricians, and businesses. Our experienced team understands electrical requirements across different project types — from single-home renovations to large-scale commercial and industrial installations — and helps you choose products that deliver both performance and value.',
+          ),
+        ),
+        array(
+          'title' => 'Our Range of Luker Products',
+          'intro' => 'As your authorized Luker dealer, we stock:',
+          'items' => array(
+            array('label' => 'LED Lights & Fixtures', 'text' => 'Indoor and outdoor lighting solutions'),
+            array('label' => 'Ceiling, Wall & Exhaust Fans', 'text' => 'Durable, energy-efficient designs'),
+            array('label' => 'Modular Switches & Sockets', 'text' => 'Sleek, safe, modern designs'),
+            array('label' => 'Wiring Accessories & Electrical Fittings', 'text' => 'Complete installation support'),
+          ),
+        ),
+        array(
+          'title' => 'Who We Serve',
+          'items' => array(
+            'Homeowners renovating or building new homes',
+            'Architects & Interior Designers sourcing quality fittings',
+            'Electricians & Contractors needing reliable bulk supply',
+            'Businesses & Builders managing commercial or industrial projects',
+          ),
+        ),
+        array(
+          'title' => 'Why Choose Gautham Enterprises as Your Luker Authorized Dealer',
+          'table' => array(
+            'headers' => array('Feature', 'Benefit'),
+            'rows' => array(
+              array('Authorized Dealership', 'Guaranteed genuine Luker products'),
+              array('Experienced Team', 'Right product guidance every time'),
+              array('Competitive Pricing', 'Best value for residential & bulk orders'),
+              array('Reliable Supply', 'Timely delivery for project deadlines'),
+              array('After-Sales Support', 'Warranty assistance & service'),
+            ),
+          ),
+        ),
+      ),
+    ),
     'categories' => array(
       ge_brand_category_entry('bulbs', 'LED Bulbs & Tubes', 'Energy-efficient LED bulbs and tube lights in warm, neutral and cool whites for every room.', 'assets/images/luker-bulbs.jpg'),
       ge_brand_category_entry('outdoor', 'Outdoor Lights', 'Post-top, garden, gate, bulkhead and outdoor wall fixtures — weather-sealed and built to last.', 'assets/images/luker-outdoor.jpg'),
@@ -129,14 +280,58 @@ function ge_brand_page_polycab()
   return array(
     'slug' => 'polycab',
     'name' => 'Polycab',
-    'dealer_badge' => 'Dealer',
+    'dealer_badge' => 'Authorized Dealer',
     'hero_title' => 'Our Wires',
     'breadcrumb' => 'Polycab Wires',
-    'hero_tagline' => 'Dealer — Polycab House Wires & 180M Packs',
+    'hero_tagline' => 'Authorized Dealer — Polycab Wires and Cables',
     'hero_video' => 'assets/videos/polycab-wires-hero.mp4',
     'range_label' => 'Our Range',
     'range_headline' => 'Trusted Polycab wire packs for faster site execution and safer modern installations.',
-    'cta_title' => 'Need a full Polycab wires BOQ for your project?',
+    'cta_title' => 'Need genuine Polycab wires and cables for your project?',
+    'seo' => array(
+      'kicker' => 'Polycab Wires and Cables',
+      'title' => 'Polycab Wires and Cables – Authorized Dealer | Gautham Enterprises',
+      'paragraphs' => array(
+        'Gautham Enterprises is a trusted Polycab authorized dealer, offering a complete range of Polycab wires and cables for residential, commercial, and industrial projects. As a certified Polycab authorized dealer, we ensure every product is 100% genuine, sourced directly through official channels, with full manufacturer warranty and support.',
+        'Polycab wires and cables are known across India for their safety standards, durability, and fire-retardant technology — making them a preferred choice for homes, offices, and industrial installations that demand reliable electrical wiring. Being an established Polycab wires and cables supplier, we stock the complete range, from house wiring cables to industrial-grade power cables, so you always get the right product for your project.',
+      ),
+      'sections' => array(
+        array(
+          'title' => 'Why Choose Gautham Enterprises as Your Polycab Authorized Dealer',
+          'items' => array(
+            '100% genuine Polycab wires and cables',
+            'FR/FRLS technology for enhanced electrical safety',
+            'Wide range for residential, commercial & industrial use',
+            'Competitive dealer pricing with bulk order support',
+            'Genuine warranty and reliable after-sales service',
+            'Timely delivery across projects of any scale',
+          ),
+        ),
+      ),
+      'closing' => 'Get in touch with Gautham Enterprises today for genuine Polycab wires and cables at the best prices.',
+    ),
+    'faqs' => array(
+      ge_brand_faq_entry(
+        'Is Gautham Enterprises an authorized Polycab dealer?',
+        'Yes, Gautham Enterprises is a certified Polycab Authorized Dealer, offering 100% genuine Polycab wires and cables with full manufacturer warranty.'
+      ),
+      ge_brand_faq_entry(
+        'What range of Polycab wires and cables do you supply?',
+        'As a Polycab Authorized Dealer, we stock house wiring cables, flexible cables, and industrial-grade power cables suitable for residential, commercial, and industrial projects.'
+      ),
+      ge_brand_faq_entry(
+        'Are Polycab wires and cables safe for home wiring?',
+        'Yes, Polycab wires and cables use FR/FRLS (Fire Retardant Low Smoke) technology, ensuring enhanced safety and durability for home and office electrical wiring.'
+      ),
+      ge_brand_faq_entry(
+        'Do you supply Polycab wires and cables for bulk or industrial projects?',
+        'Yes, as an authorized Polycab dealer, we cater to bulk orders for builders, electricians, and industries at competitive dealer pricing with timely delivery.'
+      ),
+      ge_brand_faq_entry(
+        'How do I know the Polycab wires and cables I buy are genuine?',
+        'All products purchased from Gautham Enterprises, an authorized Polycab dealer, come with proper invoices and manufacturer warranty assurance directly from Polycab.'
+      ),
+    ),
     'categories' => array(
       ge_brand_category_entry('lffr-180m', 'Polycab LF FR 180M', '180-metre LF FR packs — flame-retardant, low-smoke wires designed for safer modern installations.', 'assets/images/polycab-wires.jpg'),
       ge_brand_category_entry('frlsh-2-5-300', 'Polycab Wire 2.5 Sqmm FRLSh 300 mtrs', 'Flame-retardant, low-smoke, halogen-free house wire in a 300-metre pack — built for dependable residential wiring runs.', 'assets/images/polycab-wires.jpg'),

@@ -15,11 +15,13 @@ ge_set_brand_template_data($brand);
 get_header();
 ?>
 
-<main id="primary" class="ge-brand-page">
+<main id="primary" class="ge-brand-page<?php echo !empty($brand['seo']) ? ' ge-brand-page--seo' : ''; ?>">
   <?php
   get_template_part('template-parts/page-brand-hero');
+  get_template_part('template-parts/page-brand-seo');
   get_template_part('template-parts/page-brand-range');
   get_template_part('template-parts/page-brand-series');
+  get_template_part('template-parts/page-brand-faq');
   get_template_part('template-parts/page-brand-cta');
   get_template_part('template-parts/section-contact');
   get_template_part('template-parts/site-footer');

@@ -118,14 +118,14 @@
 
   /* FAQ accordion */
   document.querySelectorAll("[data-faq-item]").forEach(function (item) {
-    const btn = item.querySelector(".ge-faq__question");
+    const btn = item.querySelector(".ge-faq__question, .ge-bp-faq__question");
     if (!btn) return;
     btn.addEventListener("click", function () {
       const open = item.classList.contains("is-open");
       document.querySelectorAll("[data-faq-item].is-open").forEach(function (other) {
         if (other !== item) {
           other.classList.remove("is-open");
-          const otherBtn = other.querySelector(".ge-faq__question");
+          const otherBtn = other.querySelector(".ge-faq__question, .ge-bp-faq__question");
           if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
         }
       });
