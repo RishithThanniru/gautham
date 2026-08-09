@@ -115,7 +115,7 @@ require_once get_template_directory() . '/inc/nav.php';
 require_once get_template_directory() . '/inc/admin-settings.php';
 require_once get_template_directory() . '/inc/acf-fields.php';
 
-define('GE_THEME_VERSION', '2.12.0');
+define('GE_THEME_VERSION', '2.12.2');
 
 add_action('init', 'ge_create_policy_pages', 20);
 

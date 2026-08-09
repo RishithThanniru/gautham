@@ -161,10 +161,7 @@ $phone_href = $phone !== '' ? 'tel:' . preg_replace('/\s+/', '', $phone) : '#con
         </a>
         <p class="ge-bp-seo__cta-text"><?php echo esc_html($seo['closing']); ?></p>
         <span class="ge-bp-seo__cta-deco" aria-hidden="true">
-          <?php
-          $cta_arrow = (!empty($brand['slug']) && $brand['slug'] === 'luker') ? 'arrow-right' : 'arrow-down-right';
-          echo ge_lucide_icon($cta_arrow);
-          ?>
+          <?php echo ge_lucide_icon('arrow-down-right'); ?>
         </span>
       </aside>
     <?php endif; ?>
