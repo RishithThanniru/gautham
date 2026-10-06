@@ -154,7 +154,7 @@ $brand_links = array(
 
     <div class="ge-footer__bar">
 
-      <span>&copy; <?php echo esc_html(gmdate('Y')); ?> Gautham Enterprises. All rights reserved.</span>
+      <span class="ge-footer__copy">&copy; <?php echo esc_html(gmdate('Y')); ?> Gautham Enterprises. All rights reserved.</span>
 
       <span class="ge-footer__bar-links">
 
@@ -165,6 +165,26 @@ $brand_links = array(
         <a href="<?php echo esc_url(home_url('/warranty')); ?>">Warranty</a>
 
       </span>
+
+      <p class="ge-footer__credit">
+
+        Digital growth partner —
+
+        <a
+
+          href="https://www.wimira.com/"
+
+          target="_blank"
+
+          rel="noopener"
+
+          title="Wimira Digital — digital growth partner for web, UX/UI, SEO, GEO, content &amp; technology"
+
+          aria-label="Digital growth partner Wimira Digital — web design, development, UX/UI, SEO, GEO and growth services"
+
+        >Wimira Digital</a>
+
+      </p>
 
     </div>
 
