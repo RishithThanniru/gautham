@@ -267,6 +267,34 @@ function ge_brand_document_title($title)
     return $title;
   }
 
+  if (!empty($brand['meta_title'])) {
+    return $brand['meta_title'];
+  }
+
   return $brand['name'] . ' — ' . (!empty($brand['dealer_badge']) ? $brand['dealer_badge'] : 'Dealer') . ' | Gautham Enterprises';
 }
 add_filter('pre_get_document_title', 'ge_brand_document_title');
+
+function ge_brand_legacy_redirects()
+{
+  if (empty($_SERVER['REQUEST_URI'])) {
+    return;
+  }
+
+  $path = trim((string) wp_parse_url(wp_unslash($_SERVER['REQUEST_URI']), PHP_URL_PATH), '/');
+  $path_lower = strtolower($path);
+
+  $redirects = array(
+    'skava-authorized-dealer'         => '/brands/skava',
+    'services/skava-modular-switches' => '/brands/skava#modular-switches',
+    'services/switches-and-sockets'   => '/brands/skava#switches-and-sockets',
+    'services/skava-fan-regulator'    => '/brands/skava#fan-regulator',
+    'services/usb-charger'            => '/brands/skava#usb-charger',
+  );
+
+  if (isset($redirects[$path_lower])) {
+    wp_redirect(home_url($redirects[$path_lower]), 301);
+    exit;
+  }
+}
+add_action('template_redirect', 'ge_brand_legacy_redirects');

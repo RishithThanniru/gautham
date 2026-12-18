@@ -1,6 +1,6 @@
 # gautham-enterprises-theme
 
-Custom WordPress theme for **Gautham Enterprises** — homepage, About, Contact, and brand catalogue pages (Honeywell, Atomberg, Luker, Polycab).
+Custom WordPress theme for **Gautham Enterprises** — homepage, About, Contact, and brand catalogue pages (Honeywell, Atomberg, Luker, Polycab, Skava).
 
 **Theme version:** 2.5.0 (see `functions.php`)
 
@@ -49,3 +49,4 @@ Clone the repo somewhere else and junction/symlink it into Local’s `themes/gau
 | `/brands/atomberg` | `page-brand.php` |
 | `/brands/luker` | `page-brand.php` |
 | `/brands/polycab` | `page-brand.php` |
+| `/brands/skava` | `page-brand.php` |

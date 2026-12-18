@@ -63,6 +63,7 @@ Brand pages are automatic (no WP Pages needed):
 - `/brands/atomberg`
 - `/brands/luker`
 - `/brands/polycab`
+- `/brands/skava`
 
 ## 6. SEO (Rank Math)
 
@@ -102,10 +103,13 @@ For production, place real MP4s in:
 ```
 assets/videos/
   atomberg-fan-hero-v3.mp4
+  atomberg-home-hero.mp4
   polycab-wires-hero.mp4
   luker-lighting-hero.mp4
   honeywell-switches-hero-v6.mp4
+  honeywell-home-hero.mp4
   honeywell-cable-management-hero.mp4
+  skava-switches-hero.mp4
   showcase.mp4
 ```
 

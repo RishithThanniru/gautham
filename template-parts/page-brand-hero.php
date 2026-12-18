@@ -5,8 +5,9 @@ if (!$brand) {
 }
 
 $home = esc_url(home_url('/'));
-$video_src = ge_asset_uri($brand['hero_video']);
-$has_video = ge_asset_exists($brand['hero_video']) || ge_asset_json_path($brand['hero_video']);
+$video_path = !empty($brand['hero_video']) ? $brand['hero_video'] : '';
+$has_video = $video_path && (ge_asset_exists($video_path) || ge_asset_json_path($video_path));
+$video_src = $has_video ? ge_asset_uri($video_path) : '';
 ?>
 
 <section class="ge-bp-hero">

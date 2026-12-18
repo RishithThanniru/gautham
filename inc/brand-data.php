@@ -9,7 +9,7 @@ if (!defined('ABSPATH')) {
 
 function ge_get_valid_brand_slugs()
 {
-  return array('honeywell', 'atomberg', 'polycab', 'luker');
+  return array('honeywell', 'atomberg', 'polycab', 'luker', 'skava');
 }
 
 function ge_get_brand_page($slug)
@@ -22,6 +22,7 @@ function ge_get_brand_page($slug)
       'atomberg' => ge_brand_page_atomberg(),
       'polycab' => ge_brand_page_polycab(),
       'luker' => ge_brand_page_luker(),
+      'skava' => ge_brand_page_skava(),
     );
   }
 
@@ -273,6 +274,7 @@ function ge_brand_page_luker()
       ge_brand_category_entry('solar', 'Solar Lights', 'Solar-powered post, street, flood, garden, gate and wall lights — clean energy, zero wiring.', 'assets/images/luker-solar.jpg'),
       ge_brand_category_entry('strips', 'Strips & Profile Lights', 'LED strips and aluminium profile channels for architectural coves, edges and accent lighting.', 'assets/images/luker-strips.jpg'),
       ge_brand_category_entry('track', 'Track Lights', 'Surface track lights and magnetic track systems with directional beams for galleries and retail.', 'assets/images/luker-track.jpg'),
+      ge_brand_category_entry('wires', 'Luker Wires', 'Fire Zero (FR-LF) and Eco Green (HR-FR-LSH-LF) flexible copper home wires engineered for residential safety.', 'assets/images/luker-wires.jpg'),
     ),
     'series' => array(
       ge_brand_series_entry('bulbs', 'Light Every Corner', 'LED Bulbs & Tubes', 'From everyday bulbs to slim T5/T8 tubes, Luker LED lamps deliver high lumens per watt with stable color temperature and a long rated life — comfort lighting for homes, offices and retail.', array('High Lumen Efficiency', 'Warm / Neutral / Cool White Options', 'Surge Protection', 'Long Rated Life (25,000+ hrs)', 'BIS Certified'), 'assets/images/luker-bulbs.jpg', 'navy', 'light', 'brand'),
@@ -281,6 +283,7 @@ function ge_brand_page_luker()
       ge_brand_series_entry('solar', 'Powered By The Sun', 'Solar Lights', 'Solar post, street, flood, garden, gate and wall lights — integrated panels and lithium storage deliver dependable lumens with zero grid wiring and zero running cost.', array('Integrated PV + Lithium Storage', 'Dusk-to-Dawn Auto Mode', 'Zero Wiring, Zero Bills', 'IP65 Weatherproof'), 'assets/images/luker-solar.jpg', 'navy', 'light', 'brand'),
       ge_brand_series_entry('strips', 'Lines Of Light', 'Strips & Profile Lights', 'Flexible LED strips paired with anodised aluminium profile channels — for coves, edges, niches and architectural details that read as pure linear light.', array('Continuous Linear Light', 'Aluminium Profile Channels', 'Multiple CCT Options', 'Trimless & Recessed Variants'), 'assets/images/luker-strips.jpg', 'light', 'dark', 'brand'),
       ge_brand_series_entry('track', 'Aim The Light', 'Track Lights', 'Surface track lights and magnetic track systems — modular, directional, and infinitely reconfigurable. The professional choice for retail, galleries and modern homes.', array('Surface Track Lights', 'Magnetic Track System', 'Directional & Tiltable Heads', 'Modular & Reconfigurable'), 'assets/images/luker-track.jpg', 'navy', 'light', 'brand'),
+      ge_brand_series_entry('wires', 'Safer Home Wiring', 'Luker Wires', 'Luker Fire Zero (FR-LF) and Eco Green (HR-FR-LSH-LF) home wires pair high-purity electrolytic copper with flame-retardant, low-smoke, lead-free insulation — built for residential circuits and easy conduit routing.', array('Fire Zero (FR-LF) & Eco Green (HR-FR-LSH-LF)', 'High-Purity Copper Class 5 Flexibility', 'Low-Smoke & Flame-Retardant Insulation', 'Available in 45M, 90M & 180M Coils'), 'assets/images/luker-wires.jpg', 'forest', 'light', 'brand'),
     ),
   );
 }
@@ -349,6 +352,83 @@ function ge_brand_page_polycab()
     'series' => array(
       ge_brand_series_entry('lffr-180m', 'Low-Smoke, Flame-Retardant', 'Polycab LF FR 180M', 'LF FR 180-metre packs combine flame-retardant, low-smoke insulation with extra-length convenience — engineered for safer, modern installations with fewer joints on site.', array('LF FR Insulation', '180 Metres Per Coil', 'Low Smoke Emission', 'High Oxygen Index', 'Project-Ready Packaging'), 'assets/images/polycab-wires.jpg', 'navy', 'light', 'brand'),
       ge_brand_series_entry('frlsh-2-5-300', 'Safer Runs. Fewer Joints.', 'Polycab Wire 2.5 Sqmm FRLSh 300 mtrs', 'Polycab 2.5 sqmm FRLSh wire in a 300-metre pack delivers flame-retardant, low-smoke, halogen-free performance for everyday residential and light commercial wiring.', array('2.5 Sqmm Conductor', 'FRLSh Insulation', '300 Metres Per Pack', 'Low Smoke & Halogen Free', 'Easy to Strip & Install'), 'assets/images/polycab-wires.jpg', 'light', 'dark', 'brand'),
+    ),
+  );
+}
+
+function ge_brand_page_skava()
+{
+  return array(
+    'slug' => 'skava',
+    'name' => 'Skava',
+    'dealer_badge' => 'Authorized Dealer',
+    'hero_title' => 'Our Switches',
+    'breadcrumb' => 'Skava Switches',
+    'hero_tagline' => 'Authorized Dealer — Skava Luxury Modular Switches',
+    'hero_video' => 'assets/videos/skava-switches-hero.mp4',
+    'meta_title' => 'Skava Authorized Dealer | Gautham Enterprises',
+    'meta_description' => 'Looking for a Skava authorized dealer in Secunderabad? Gautham Enterprises stocks Skava modular switches, switches & sockets, fan regulators and USB chargers for homes and offices.',
+    'focus_keyword' => 'Skava Authorized Dealer',
+    'range_label' => 'Our Range',
+    'range_headline' => '',
+    'cta_title' => 'Need genuine Skava modular switches, sockets, fan regulators or USB chargers?',
+    'seo' => array(
+      'kicker' => 'Skava Luxury Modular Switches',
+      'title' => 'Skava Authorized Dealer | Gautham Enterprises',
+      'paragraphs' => array(
+        'Switches and sockets are the parts of a room you touch every day, and they are noticed more than most people expect. SKAVA designs luxury modular switches, switches & sockets, fan regulators and USB chargers that combine a refined look with dependable everyday use. As a Skava authorized dealer, Gautham Enterprises brings this range to homeowners, builders, architects and interior designers in Secunderabad and across Hyderabad and South India.',
+        'Buying from an authorized dealer means you get genuine SKAVA products, correct product guidance and proper after-sales support. You also avoid the risk of imitation products, which can be a real safety concern with electrical fittings. Our team helps you choose the right modules, plates and finishes for your project.',
+        'SKAVA modular switches and sockets are designed for people who want their interiors to look complete down to the smallest detail — with premium design, clean lines, advanced safety and durable build quality for contemporary homes, villas, apartments and offices. Complete every switchboard with matching SKAVA fan regulators for smooth fan speed control and SKAVA modular USB chargers for clutter-free wall charging without bulky adapters.',
+        'If you are building or renovating, Gautham Enterprises can prepare a room-by-room list and a consolidated quotation covering modular switches, switches & sockets, fan regulators and USB chargers. Along with Skava, we stock Luker LED lighting, Honeywell switches, Polycab wires and cables, and Atomberg fans, so you can source your electrical needs from one place. We also supply builders, contractors, architects, hotels, offices and retail stores in volume.',
+      ),
+      'sections' => array(
+        array(
+          'title' => 'Why Buy From a Skava Authorized Dealer',
+          'items' => array(
+            ge_brand_seo_feature('Premium design', 'Clean, modern finishes across switches, sockets, regulators and USB chargers', 'sparkles'),
+            ge_brand_seo_feature('Advanced safety', 'Built with electrical safety in mind for homes and offices', 'shield-check'),
+            ge_brand_seo_feature('Durable quality', 'Made for long-term, everyday use', 'badge-check'),
+            ge_brand_seo_feature('Modern elegance', 'Coordinated plates and modules that raise the finish of any room', 'layers'),
+            ge_brand_seo_feature('Bulk and project supply', 'Consolidated quotations for builders, contractors and offices', 'truck'),
+            ge_brand_seo_feature('Showroom in Secunderabad', 'See the SKAVA range in person and feel the finish before you decide', 'map-pin'),
+          ),
+        ),
+      ),
+      'closing' => 'See the SKAVA range in person and feel the finish before you decide. Visit Gautham Enterprises in Secunderabad, or call us for product guidance and a quotation.',
+    ),
+    'faqs' => array(
+      ge_brand_faq_entry(
+        'Is Gautham Enterprises an authorized Skava dealer?',
+        'Yes, Gautham Enterprises is a Skava authorized dealer in Secunderabad, bringing genuine SKAVA products, correct product guidance and proper after-sales support to homeowners, builders, architects and interior designers.'
+      ),
+      ge_brand_faq_entry(
+        'What range of Skava products do you supply?',
+        'We stock SKAVA modular switches, switches & sockets, fan regulators and modular USB chargers, along with coordinated plates and finishes for homes, offices and commercial projects.'
+      ),
+      ge_brand_faq_entry(
+        'Are Skava switches and sockets suitable for homes and offices?',
+        'Yes, SKAVA modular switches, sockets, fan regulators and USB chargers combine premium design and modern elegance with advanced safety and durable build quality — suited for bedrooms, living rooms, kitchens, workstations, reception areas, offices and showrooms.'
+      ),
+      ge_brand_faq_entry(
+        'Do you supply Skava products for bulk or project orders?',
+        'Yes, we supply builders, contractors, architects, hotels, offices and retail stores with SKAVA products in volume, and can prepare a room-by-room list and consolidated quotation.'
+      ),
+      ge_brand_faq_entry(
+        'How do I confirm the Skava products I buy are genuine?',
+        'Buying from an authorized dealer means you get genuine SKAVA products and avoid the risk of imitation electrical fittings. You can also visit our showroom in Secunderabad to see the SKAVA range in person.'
+      ),
+    ),
+    'categories' => array(
+      ge_brand_category_entry('modular-switches', 'Modular Switches', 'Skava modular switches combine premium design, advanced safety and durable build quality for homes, offices and commercial spaces.', 'assets/images/skava-modular-switches.jpg'),
+      ge_brand_category_entry('switches-and-sockets', 'Switches & Sockets', 'Skava switches and sockets combine premium design with dependable build quality and safety for everyday household and office use.', 'assets/images/skava-switches-sockets.jpg'),
+      ge_brand_category_entry('fan-regulator', 'Fan Regulators', 'A modular unit that fits into your switchboard alongside Skava switches and sockets for smooth, easy fan speed control.', 'assets/images/skava-fan-regulator.jpg'),
+      ge_brand_category_entry('usb-charger', 'USB Chargers', 'A modular wall unit that fits into your switchboard for clutter-free device charging without bulky adapters.', 'assets/images/skava-usb-charger.jpg'),
+    ),
+    'series' => array(
+      ge_brand_series_entry('modular-switches', 'Simple, Modern Elegance', 'Modular Switches', 'Skava modular switches combine premium design, advanced safety and durable build quality. They suit homes and offices where switches are meant to be seen and used every day, bringing simple, modern elegance across living rooms, bedrooms, kitchens, offices, showrooms, clinics and hospitality spaces.', array('Premium Design & Modern Finishes', 'Advanced Electrical Safety', 'Durable Everyday Build Quality', 'Coordinated Plates & Finishes', 'Residential & Commercial Fit-Outs'), 'assets/images/skava-modular-switches.jpg', 'navy', 'light', 'brand'),
+      ge_brand_series_entry('switches-and-sockets', 'Simple Luxury, Everyday Power', 'Switches & Sockets', 'Switches and sockets are the parts of your electrical setup you touch every day. Skava switches and sockets combine premium design with dependable build quality for homes, apartments, offices, showrooms and commercial projects — pairing safety and durability with matching switch plates.', array('Premium Design for Modern Interiors', 'Advanced Safety for Household & Office Use', 'Durable, Trouble-Free Service', 'Room-by-Room Layout Planning', 'Bulk Orders & Consolidated Quotations'), 'assets/images/skava-switches-sockets.jpg', 'light', 'dark', 'brand'),
+      ge_brand_series_entry('fan-regulator', 'Smooth, Easy Control', 'Fan Regulators', 'A Skava fan regulator is a modular unit that fits into your switchboard and lets you adjust the speed of your ceiling or wall fan. It sits alongside your Skava switches and sockets on the same plate so the whole board looks consistent and clean across bedrooms, living rooms, offices and hotels.', array('Luxury Modular Switchboard Finish', 'Smooth, Easy Speed Control', 'Made for Daily Use', 'Matches Skava Switches & Plates', 'Homes, Offices, Hotels & Showrooms'), 'assets/images/skava-fan-regulator.jpg', 'charcoal', 'light', 'brand'),
+      ge_brand_series_entry('usb-charger', 'Clutter-Free Charging', 'USB Chargers', 'A Skava USB charger is a modular wall unit that fits into your switchboard alongside your regular switches and sockets. It gives you a ready USB port next to your bed, desk, sofa or reception counter — plug in a cable and charge phones or tablets straight from the wall with no bulky adapter needed.', array('Luxury Modular Design', 'Clutter-Free Wall Charging', 'Built for Everyday Use', 'Fits a Complete Skava Setup', 'Bedrooms, Workstations, Hotels & Offices'), 'assets/images/skava-usb-charger.jpg', 'light', 'dark', 'brand'),
     ),
   );
 }

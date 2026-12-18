@@ -44,7 +44,7 @@ $home = esc_url(home_url('/'));
 
           and infrastructure projects across South India with Honeywell, Atomberg,
 
-          Luker and Polycab — backed by on-floor expertise and after-sales care
+          Luker, Polycab and Skava — backed by on-floor expertise and after-sales care
 
           that keeps builders, electricians and homeowners coming back.
 

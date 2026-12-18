@@ -115,7 +115,7 @@ require_once get_template_directory() . '/inc/nav.php';
 require_once get_template_directory() . '/inc/admin-settings.php';
 require_once get_template_directory() . '/inc/acf-fields.php';
 
-define('GE_THEME_VERSION', '2.12.2');
+define('GE_THEME_VERSION', '2.12.7');
 
 add_action('init', 'ge_create_policy_pages', 20);
 
@@ -186,7 +186,7 @@ function ge_contact_page_meta()
     return;
   }
 
-  $description = 'Reach Gautham Enterprises for Honeywell, Atomberg, Luker and Polycab quotes, project supply and after-sales service. Visit the showroom or send a message.';
+  $description = 'Reach Gautham Enterprises for Honeywell, Atomberg, Luker, Polycab and Skava quotes, project supply and after-sales service. Visit the showroom or send a message.';
   echo '<meta name="description" content="' . esc_attr($description) . '">' . "\n";
   echo '<meta property="og:title" content="Contact Us — Gautham Enterprises">' . "\n";
   echo '<meta property="og:description" content="Talk to our team about switches, fans, lighting and wires — for a single room or an entire tower.">' . "\n";
@@ -200,7 +200,7 @@ function ge_about_page_meta()
     return;
   }
 
-  $description = 'Gautham Enterprises has powered homes, offices and worksites across South India since 2021 — Luker authorised dealer and dealer for Honeywell, Atomberg and Polycab.';
+  $description = 'Gautham Enterprises has powered homes, offices and worksites across South India since 2021 — Luker and Skava authorised dealer and dealer for Honeywell, Atomberg and Polycab.';
   echo '<meta name="description" content="' . esc_attr($description) . '">' . "\n";
   echo '<meta property="og:title" content="About Us — Gautham Enterprises">' . "\n";
   echo '<meta property="og:description" content="From a neighbourhood counter to a trusted multi-brand electrical destination — discover the story, values and people behind Gautham Enterprises.">' . "\n";
@@ -233,10 +233,15 @@ function ge_brand_page_meta()
     return;
   }
 
-  $title = $brand['name'];
-  $description = 'Explore the complete ' . $title . ' range available at Gautham Enterprises.';
+  $title = !empty($brand['meta_title']) ? $brand['meta_title'] : ($brand['name'] . ' — Gautham Enterprises');
+  $description = !empty($brand['meta_description'])
+    ? $brand['meta_description']
+    : ('Explore the complete ' . $brand['name'] . ' range available at Gautham Enterprises.');
   echo '<meta name="description" content="' . esc_attr($description) . '">' . "\n";
-  echo '<meta property="og:title" content="' . esc_attr($title) . ' — Gautham Enterprises">' . "\n";
+  if (!empty($brand['focus_keyword'])) {
+    echo '<meta name="keywords" content="' . esc_attr($brand['focus_keyword']) . '">' . "\n";
+  }
+  echo '<meta property="og:title" content="' . esc_attr($title) . '">' . "\n";
   echo '<meta property="og:description" content="' . esc_attr($description) . '">' . "\n";
   echo '<meta property="og:type" content="website">' . "\n";
 }
@@ -248,7 +253,7 @@ function ge_blog_page_meta()
     return;
   }
 
-  $description = 'Guides, product insights and electrical trade updates from Gautham Enterprises — Honeywell, Luker, Atomberg and Polycab supply across South India.';
+  $description = 'Guides, product insights and electrical trade updates from Gautham Enterprises — Honeywell, Luker, Atomberg, Polycab and Skava supply across South India.';
   echo '<meta name="description" content="' . esc_attr($description) . '">' . "\n";
   echo '<meta property="og:title" content="Blog — Gautham Enterprises">' . "\n";
   echo '<meta property="og:description" content="' . esc_attr($description) . '">' . "\n";

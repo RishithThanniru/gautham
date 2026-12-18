@@ -34,7 +34,7 @@
 
 Brand pages, projects, hero slides, About page sections, most images — see `inc/data.php`, `inc/brand-data.php`, `assets/images/`.
 
-Brand URLs (automatic): `/brands/honeywell`, `/brands/honeywell/cable-management`, `/brands/atomberg`, `/brands/luker`, `/brands/polycab`
+Brand URLs (automatic): `/brands/honeywell`, `/brands/honeywell/cable-management`, `/brands/atomberg`, `/brands/luker`, `/brands/polycab`, `/brands/skava`
 
 ## Git
 

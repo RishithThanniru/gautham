@@ -52,6 +52,19 @@ $hero_slides = array(
     'image' => get_template_directory_uri() . '/assets/images/gm-placeholders/all/gm-all-026.png',
     'alt' => 'Electrical infrastructure placeholder',
   ),
+  array(
+    'brand' => 'Skava',
+    'category' => 'Modular Switches',
+    'title' => "Simple Luxury<br>On Every Wall",
+    'description' => 'SKAVA designs luxury modular switches, switches & sockets, fan regulators and USB chargers that combine a refined look with dependable everyday use.',
+    'cta_primary' => 'Explore Skava',
+    'cta_secondary' => 'View Products',
+    'card_title' => 'Skava',
+    'card_subtitle' => 'Luxury Switches',
+    'mood' => 'is-red',
+    'image' => get_template_directory_uri() . '/assets/images/slide-skava.jpg',
+    'alt' => 'Skava luxury modular switches',
+  ),
 );
 ?>
 

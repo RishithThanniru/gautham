@@ -7,9 +7,10 @@ $slides = ge_get_hero_slides();
     <?php foreach ($slides as $i => $slide) : ?>
       <div class="ge-hero-bg__slide<?php echo $i === 0 ? ' is-active' : ''; ?>" data-hero-slide="<?php echo esc_attr($i); ?>">
         <?php
-        $video_src = ge_asset_uri($slide['video']);
-        $has_video = ge_asset_exists($slide['video']) || ge_asset_json_path($slide['video']);
+        $video_path = !empty($slide['video']) ? $slide['video'] : '';
+        $has_video = $video_path && (ge_asset_exists($video_path) || ge_asset_json_path($video_path));
         if ($has_video) :
+          $video_src = ge_asset_uri($video_path);
           ?>
           <video autoplay loop muted playsinline poster="<?php echo esc_url(ge_asset_uri($slide['poster'])); ?>">
             <source src="<?php echo esc_url($video_src); ?>" type="video/mp4">

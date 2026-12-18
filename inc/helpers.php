@@ -242,7 +242,7 @@ function ge_create_policy_pages()
 <h2>Intellectual Property</h2>
 <p>All website content including text, graphics, logos, images, and design elements are the property of Gautham Enterprises or their respective owners and may not be copied or reproduced without permission.</p>
 <h2>Third-Party Brands</h2>
-<p>All trademarks, logos, and product names including Honeywell, Luker, Atomberg, and Polycab belong to their respective owners. Their appearance on this website does not imply ownership by Gautham Enterprises.</p>
+<p>All trademarks, logos, and product names including Honeywell, Luker, Atomberg, Polycab, and Skava belong to their respective owners. Their appearance on this website does not imply ownership by Gautham Enterprises.</p>
 <h2>Limitation of Liability</h2>
 <p>Gautham Enterprises shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use of this website or reliance on its content.</p>
 <h2>Governing Law</h2>

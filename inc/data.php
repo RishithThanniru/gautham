@@ -31,7 +31,7 @@ function ge_get_hero_slides()
       'paragraph' => 'Touch-smart switches engineered with aerospace-grade precision — one tap dims the mood, another secures the home. Where automation meets elegance.',
       'dealer_label' => 'Dealer',
       'poster' => 'assets/images/slide-switches.jpg',
-      'video' => 'assets/videos/honeywell-switches-hero-v6.mp4',
+      'video' => 'assets/videos/honeywell-home-hero.mp4',
       'brand' => 'Honeywell',
       'category' => 'Smart Switches',
       'logo' => 'assets/images/logo-honeywell.png',
@@ -44,23 +44,23 @@ function ge_get_hero_slides()
       'paragraph' => 'Whisper-quiet BLDC motors paired with IoT intelligence — 65% less energy, zero hum, infinite breeze. The ceiling fan, evolved.',
       'dealer_label' => 'Dealer',
       'poster' => 'assets/images/slide-fans.jpg',
-      'video' => 'assets/videos/atomberg-fan-hero-v3.mp4',
+      'video' => 'assets/videos/atomberg-home-hero.mp4',
       'brand' => 'Atomberg',
       'category' => 'BLDC Fans',
       'logo' => 'assets/images/logo-atomberg.svg',
     ),
     array(
-      'badge' => 'Polycab',
-      'wordmark' => 'POLYCAB',
-      'tagline' => 'Zero-failure engineering',
-      'headline' => array('The Invisible', 'Backbone of India'),
-      'paragraph' => 'Flame-retardant, oxygen-free copper cabling that carries the pulse of skyscrapers, smart factories, and homes — built for generations.',
+      'badge' => 'Skava',
+      'wordmark' => 'SKAVA',
+      'tagline' => 'Luxury modular design',
+      'headline' => array('Simple Luxury', 'On Every Wall'),
+      'paragraph' => 'SKAVA designs luxury modular switches, switches & sockets, fan regulators and USB chargers that combine a refined look with dependable everyday use.',
       'dealer_label' => 'Dealer',
-      'poster' => 'assets/images/slide-wires.jpg',
-      'video' => 'assets/videos/polycab-wires-hero.mp4',
-      'brand' => 'Polycab',
-      'category' => 'Wires & Cables',
-      'logo' => 'assets/images/logo-polycab.png',
+      'poster' => 'assets/images/slide-skava.jpg',
+      'video' => 'assets/videos/skava-switches-hero.mp4',
+      'brand' => 'Skava',
+      'category' => 'Modular Switches',
+      'logo' => 'assets/images/logo-skava.png',
     ),
   );
 }
@@ -78,6 +78,7 @@ function ge_get_nav_brands()
         array('label' => 'Outdoor Lights', 'url' => home_url('/brands/luker#outdoor')),
         array('label' => 'Industrial Lights', 'url' => home_url('/brands/luker#industrial')),
         array('label' => 'Solar & Track', 'url' => home_url('/brands/luker#solar')),
+        array('label' => 'Luker Wires', 'url' => home_url('/brands/luker#wires')),
       ),
     ),
     array(
@@ -117,6 +118,18 @@ function ge_get_nav_brands()
         array('label' => 'Polycab Wire 2.5 Sqmm FRLSh 300 mtrs', 'url' => home_url('/brands/polycab#frlsh-2-5-300')),
       ),
     ),
+    array(
+      'slug' => 'skava',
+      'name' => 'Skava',
+      'category' => 'Modular Switches',
+      'logo' => 'assets/images/logo-skava.png',
+      'sub' => array(
+        array('label' => 'Modular Switches', 'url' => home_url('/brands/skava#modular-switches')),
+        array('label' => 'Switches & Sockets', 'url' => home_url('/brands/skava#switches-and-sockets')),
+        array('label' => 'Fan Regulators', 'url' => home_url('/brands/skava#fan-regulator')),
+        array('label' => 'USB Chargers', 'url' => home_url('/brands/skava#usb-charger')),
+      ),
+    ),
   );
 }
 
@@ -126,7 +139,7 @@ function ge_get_brands_grid()
     array('name' => 'Luker', 'slug' => 'luker', 'tagline' => 'Architectural & ambient lighting', 'logo' => 'assets/images/logo-luker.svg'),
     array('name' => 'Honeywell', 'slug' => 'honeywell', 'tagline' => 'Smart switches & home automation', 'logo' => 'assets/images/logo-honeywell.png'),
     array('name' => 'Atomberg', 'slug' => 'atomberg', 'tagline' => 'Energy-efficient BLDC fans', 'logo' => 'assets/images/logo-atomberg.svg'),
-    array('name' => 'Polycab', 'slug' => 'polycab', 'tagline' => 'Zero-failure wires & cables', 'logo' => 'assets/images/logo-polycab.png'),
+    array('name' => 'Skava', 'slug' => 'skava', 'tagline' => 'Luxury modular switches & sockets', 'logo' => 'assets/images/logo-skava.png'),
   );
 }
 
@@ -206,8 +219,8 @@ function ge_get_spaces()
 function ge_get_why_values()
 {
   return array(
-    array('num' => '01', 'title' => 'Multi-Brand Electrical Dealer', 'body' => 'Official supply partner for Honeywell, Luker, Atomberg and Polycab — Luker as authorised dealer, every product 100% genuine.'),
-    array('num' => '02', 'title' => 'Four Premium Brands', 'body' => 'Curated range from Honeywell, Luker, Atomberg and Polycab — premium electrical products under one roof.'),
+    array('num' => '01', 'title' => 'Multi-Brand Electrical Dealer', 'body' => 'Official supply partner for Honeywell, Luker, Atomberg, Polycab and Skava — Luker and Skava as authorised dealer, every product 100% genuine.'),
+    array('num' => '02', 'title' => 'Five Premium Brands', 'body' => 'Curated range from Honeywell, Luker, Atomberg, Polycab and Skava — premium electrical products under one roof.'),
     array('num' => '03', 'title' => 'South India Supply Chain', 'body' => 'From single villas to multi-unit towers across South India — bulk orders, site deliveries and dealer drops handled end-to-end.'),
     array('num' => '04', 'title' => 'Reliable After-Sales Support', 'body' => 'Warranty-backed stock, fast replacements and a team that stays reachable after the sale.'),
   );
@@ -218,7 +231,7 @@ function ge_get_why_stats()
   return array(
     array('value' => '5+', 'label' => 'Years Of Experience'),
     array('value' => '50+', 'label' => 'Projects Supplied'),
-    array('value' => '4', 'label' => 'Premium Brands'),
+    array('value' => '5', 'label' => 'Premium Brands'),
     array('value' => '1k', 'label' => 'Happy Clients'),
   );
 }
@@ -278,7 +291,7 @@ function ge_get_about_stats()
 function ge_get_about_features()
 {
   return array(
-    array('n' => '01', 'title' => 'Multi-Brand Electrical Dealer', 'body' => 'Genuine inventory from Honeywell, Atomberg, Luker and Polycab — Luker as authorised dealer, every box fully traceable.', 'tone' => 'mint'),
+    array('n' => '01', 'title' => 'Multi-Brand Electrical Dealer', 'body' => 'Genuine inventory from Honeywell, Atomberg, Luker, Polycab and Skava — every box fully traceable.', 'tone' => 'mint'),
     array('n' => '02', 'title' => 'End-to-End Project Support', 'body' => 'From BOQ and site walk-through to delivery, replacement and after-sales — one team, one accountable point.', 'tone' => 'dark'),
     array('n' => '03', 'title' => 'Client-First Counter', 'body' => 'Walk in, talk to a real expert. We match products to your space, budget and load — never push the shelf.', 'tone' => 'white'),
     array('n' => '04', 'title' => 'Bulk & Project Pricing', 'body' => 'Builders, contractors and interior firms get transparent slab pricing, GST invoices and on-time supply.', 'tone' => 'gold'),
@@ -326,5 +339,6 @@ function ge_get_about_brand_logos()
     'assets/images/logo-honeywell.png',
     'assets/images/logo-atomberg.svg',
     'assets/images/logo-polycab.png',
+    'assets/images/logo-skava.png',
   );
 }

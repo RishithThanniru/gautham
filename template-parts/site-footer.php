@@ -22,6 +22,8 @@ $brand_links = array(
 
   array('label' => 'Polycab Wires', 'href' => home_url('/brands/polycab')),
 
+  array('label' => 'Skava Switches', 'href' => home_url('/brands/skava')),
+
 );
 
 ?>
